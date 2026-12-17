@@ -23,8 +23,7 @@ window.SITE_CONTENT = {
     office: "490 Illinois Street, Floor 7 · San Francisco, CA 94158",
     email: "mariana.raniereneves@ucsf.edu",
     // Compact headshot displayed beside the About section.
-    // Set to e.g. "assets/img/profile.jpg" once added.
-    photo: "",
+    photo: "assets/img/profile.jpg",
     photoAlt: "Portrait of Mariana R. Neves",
     photoCaption: "Mariana R. Neves, PhD — San Francisco, CA",
     summary:
