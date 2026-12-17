@@ -15,7 +15,7 @@ window.SITE_CONTENT = {
   profile: {
     name: "Mariana R. Neves",
     degree: "PhD",
-    kicker: "Probabilistic Modelling · Machine Learning · Decision-Making under Uncertainty",
+    kicker: "Statistical Modelling · Machine Learning · Decision Science",
     role: "Postdoctoral Researcher",
     affiliation: "Philip R. Lee Institute for Health Policy Studies, University of California, San Francisco",
     affiliationUrl: "https://healthpolicy.ucsf.edu/profile/mariana-neves",
