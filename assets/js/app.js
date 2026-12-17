@@ -123,15 +123,18 @@
         .join("");
     }
 
-    renderAboutPhoto(profile);
   }
 
-  function renderAboutPhoto(profile) {
-    const slot = document.getElementById("about-photo-slot");
-    if (!slot) return;
+  /* ------------------------------------------------------------------------
+     2. About Section (Compact Portrait + Wrapped Prose)
+     ------------------------------------------------------------------------ */
+  function renderAbout() {
+    const container = document.getElementById("about-content");
+    if (!container) return;
 
-    if (profile.photo) {
-      slot.innerHTML = `
+    const { profile, about } = data;
+    const photoHtml = profile.photo
+      ? `
         <figure class="about-portrait">
           <img
             src="${escapeHtml(profile.photo)}"
@@ -139,36 +142,17 @@
             class="about-portrait-img"
           />
         </figure>
-      `;
-    } else {
-      slot.innerHTML = "";
-    }
-  }
+      `
+      : "";
 
-  /* ------------------------------------------------------------------------
-     2. About Section
-     ------------------------------------------------------------------------ */
-  function renderAbout() {
-    const bioEl = document.getElementById("about-paragraphs");
-    if (bioEl) {
-      bioEl.innerHTML = data.about.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join("");
-    }
+    const paragraphsHtml = (about.paragraphs || [])
+      .map(
+        (p, idx) =>
+          `<p${idx === 0 ? ' class="bio-lead"' : ""}>${escapeHtml(p)}</p>`
+      )
+      .join("");
 
-    const pillarsEl = document.getElementById("research-pillars");
-    if (pillarsEl) {
-      pillarsEl.innerHTML = data.about.pillars
-        .map(
-          (pillar) => `
-          <div class="pillar-item">
-            <span class="pillar-num">${escapeHtml(pillar.num)}</span>
-            <div>
-              <h3 class="pillar-title">${escapeHtml(pillar.title)}</h3>
-              <p class="pillar-desc">${escapeHtml(pillar.description)}</p>
-            </div>
-          </div>`
-        )
-        .join("");
-    }
+    container.innerHTML = photoHtml + paragraphsHtml;
   }
 
   /* ------------------------------------------------------------------------

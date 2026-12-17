@@ -456,63 +456,6 @@ input:focus-visible {
   color: var(--accent-teal);
 }
 
-/* Compact Portrait Next to About */
-.about-photo-slot {
-  margin: 18px 0 16px;
-}
-
-.about-photo-slot:empty {
-  display: none;
-}
-
-.about-portrait {
-  margin: 0;
-  width: 152px;
-}
-
-.about-portrait-img {
-  width: 152px;
-  height: 152px;
-  object-fit: cover;
-  object-position: center top;
-  border-radius: 10px;
-  border: 1px solid var(--border-hairline);
-  padding: 5px;
-  background: var(--bg-elevated);
-  box-shadow: var(--shadow-subtle);
-}
-
-.about-portrait-pending {
-  width: 152px;
-  height: 152px;
-  border-radius: 10px;
-  border: 1px dashed var(--border-strong);
-  background: var(--bg-elevated);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 14px;
-  gap: 6px;
-  color: var(--ink-muted);
-}
-
-.about-portrait-monogram {
-  font-family: var(--font-serif);
-  font-size: 1.75rem;
-  font-weight: 500;
-  color: var(--accent-teal);
-  line-height: 1;
-}
-
-.about-portrait-note {
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
-  line-height: 1.4;
-  color: var(--ink-muted);
-}
-
 /* ==========================================================================
    Editorial Section Layout
    ========================================================================== */
@@ -565,57 +508,53 @@ input:focus-visible {
 }
 
 /* ==========================================================================
-   About & Research Pillars
+   About & Wrapped Portrait
    ========================================================================== */
+
+.bio-with-photo {
+  max-width: 70ch;
+}
+
+.bio-with-photo::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.about-portrait {
+  float: left;
+  margin: 6px 26px 14px 0;
+  width: 152px;
+}
+
+.about-portrait-img {
+  width: 152px;
+  height: 152px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 10px;
+  border: 1px solid var(--border-hairline);
+  padding: 5px;
+  background: var(--bg-elevated);
+  box-shadow: var(--shadow-subtle);
+}
 
 .bio-prose p {
   margin: 0 0 18px;
   font-size: 1.01rem;
   line-height: 1.78;
   color: var(--ink-secondary);
-  max-width: 68ch;
 }
 
-.bio-prose p:first-child {
+.bio-prose p:last-child {
+  margin-bottom: 0;
+}
+
+.bio-prose .bio-lead {
   font-family: var(--font-serif);
   font-size: 1.24rem;
   line-height: 1.62;
   color: var(--ink-primary);
-}
-
-.pillars-list {
-  margin-top: 36px;
-  border-top: 1px solid var(--border-hairline);
-}
-
-.pillar-item {
-  display: grid;
-  grid-template-columns: 44px minmax(0, 1fr);
-  gap: 16px;
-  padding: 20px 0;
-  border-bottom: 1px solid var(--border-hairline);
-}
-
-.pillar-num {
-  font-family: var(--font-mono);
-  font-size: 0.82rem;
-  color: var(--accent-clay);
-  padding-top: 3px;
-}
-
-.pillar-title {
-  font-family: var(--font-serif);
-  font-size: 1.16rem;
-  font-weight: 500;
-  color: var(--ink-primary);
-  margin: 0 0 6px;
-}
-
-.pillar-desc {
-  margin: 0;
-  font-size: 0.93rem;
-  line-height: 1.65;
-  color: var(--ink-secondary);
 }
 
 /* ==========================================================================
@@ -1273,11 +1212,14 @@ input:focus-visible {
     position: static;
   }
 
-  .about-portrait,
-  .about-portrait-img,
-  .about-portrait-pending {
-    width: 128px;
-    height: 128px;
+  .about-portrait {
+    width: 124px;
+    margin: 4px 18px 10px 0;
+  }
+
+  .about-portrait-img {
+    width: 124px;
+    height: 124px;
   }
 
   .projects-grid {

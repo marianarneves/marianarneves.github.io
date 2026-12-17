@@ -5,7 +5,7 @@
  * Edit this file directly (even in GitHub's web editor) to update your bio,
  * publications, projects, teaching experience, CV, or profile photo.
  *
- * To add your headshot photo:
+ * To update your headshot photo:
  *   1. Upload your photo into assets/img/ (e.g., assets/img/profile.jpg)
  *   2. Set `profile.photo` below to "assets/img/profile.jpg"
  * ============================================================================
@@ -15,19 +15,18 @@ window.SITE_CONTENT = {
   profile: {
     name: "Mariana R. Neves",
     degree: "PhD",
-    kicker: "Health Policy · Decision Modeling · Causal AI",
+    kicker: "Probabilistic Modelling · Machine Learning · Decision-Making under Uncertainty",
     role: "Postdoctoral Researcher",
     affiliation: "Philip R. Lee Institute for Health Policy Studies, University of California, San Francisco",
     affiliationUrl: "https://healthpolicy.ucsf.edu/profile/mariana-neves",
     location: "San Francisco, CA",
     office: "490 Illinois Street, Floor 7 · San Francisco, CA 94158",
     email: "mariana.raniereneves@ucsf.edu",
-    // Compact headshot displayed beside the About section.
+    // Compact headshot wrapped by the About text.
     photo: "assets/img/profile.jpg",
     photoAlt: "Portrait of Mariana R. Neves",
-    photoCaption: "Mariana R. Neves, PhD — San Francisco, CA",
     summary:
-      "I develop Bayesian networks, risk prediction models, and cost-effectiveness decision frameworks to support personalized, equitable clinical and public health decision-making.",
+      "I develop and evaluate probabilistic models, machine learning frameworks, and decision-analytic methods for prediction, risk stratification, and decision support under uncertainty.",
     links: {
       scholar: "https://scholar.google.com/citations?hl=en&user=-Qf0K5gAAAAJ",
       researchgate: "https://www.researchgate.net/profile/Mariana-Neves-5",
@@ -40,29 +39,9 @@ window.SITE_CONTENT = {
 
   about: {
     paragraphs: [
-      "I am a Postdoctoral Researcher at the Philip R. Lee Institute for Health Policy Studies at the University of California, San Francisco (UCSF), working at the intersection of statistical modelling, causal inference, and medical decision-making.",
-      "Before joining UCSF, I was a Postdoctoral Associate at the Yale School of Public Health and worked as a Senior Mathematical Modeller at the Office for Health Improvement and Disparities (OHID) within the UK Department of Health and Social Care, alongside serving as a Teaching Fellow at Queen Mary University of London (QMUL).",
-      "I hold a PhD in Computer Science from Queen Mary University of London and both a BSc and MSc in Statistics from the Federal University of Rio de Janeiro (UFRJ). During my doctoral research, I developed causal dynamic Bayesian networks for managing glucose control in gestational diabetes and studied how clinical AI systems can be built and evaluated for real-world adoption."
-    ],
-    pillars: [
-      {
-        num: "01",
-        title: "Risk-Informed Clinical Decision Modeling",
-        description:
-          "Integrating machine learning risk predictions with economic and health-outcome decision models to guide personalized, value-based treatment choices under diagnostic uncertainty."
-      },
-      {
-        num: "02",
-        title: "Bayesian Networks & Causal Inference",
-        description:
-          "Designing transparent, expert-informed probabilistic graphical models and reusable medical idioms that support interventional reasoning and clinical trustworthiness."
-      },
-      {
-        num: "03",
-        title: "Public Health & Data Science for Social Good",
-        description:
-          "Applying mathematical modelling and statistical analysis to high-stakes policy questions—from drug-resistant tuberculosis and maternal health to public health disparities."
-      }
+      "I am a researcher in statistical and computational methods with training in Statistics (BSc, MSc) and Computer Science (PhD). My work centres on statistical modelling, machine learning, and decision science.",
+      "I develop and evaluate analytical frameworks for prediction, risk stratification, and decision support under uncertainty. While healthcare has been my primary application domain, my research is driven by methodological innovation, interdisciplinary collaboration, and the rigorous application of quantitative methods to complex real-world problems.",
+      "I am currently a Postdoctoral Researcher at the Philip R. Lee Institute for Health Policy Studies at the University of California, San Francisco (UCSF). Previously, I was a Postdoctoral Associate at the Yale School of Public Health, a Senior Mathematical Modeller at the UK Department of Health and Social Care (OHID), and a Teaching Fellow at Queen Mary University of London (QMUL), where I completed my PhD following my BSc and MSc in Statistics at the Federal University of Rio de Janeiro (UFRJ)."
     ]
   },
 
@@ -75,7 +54,7 @@ window.SITE_CONTENT = {
       authors:
         "Tianfang Shao, Mariana R. Neves, Molly Franke, Carole Mitnick, Jennifer Furin, Ted Cohen, Reza Yaesoubi",
       venue: "PLOS Medicine",
-      topics: ["Tuberculosis", "Decision Modeling"],
+      topics: ["Machine Learning", "Decision Modelling", "Tuberculosis"],
       paperUrl: "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1004965",
       codeUrl: "",
       citation:
@@ -91,13 +70,13 @@ window.SITE_CONTENT = {
       authors:
         "Mariana R. Neves, Molly Franke, Carole Mitnick, Nelly Ciobanu, Valeriu Crudu, Jennifer Furin, Ted Cohen, Reza Yaesoubi",
       venue: "medRxiv / PubMed Central (PMC12363708)",
-      topics: ["Decision Modeling", "Tuberculosis"],
+      topics: ["Decision Modelling", "Machine Learning", "Tuberculosis"],
       paperUrl: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12363708/",
       codeUrl: "https://github.com/marianarneves/DR-TB-Modelling",
       citation:
         "Neves, M. R., Franke, M., Mitnick, C., Ciobanu, N., Crudu, V., Furin, J., Cohen, T., & Yaesoubi, R. (2025). Using risk prediction models to inform personalized, cost-effective treatment recommendations. medRxiv. https://doi.org/10.1101/2025.08.07.25333118",
       abstract:
-        "Develops probability-based and classification-based methods to integrate disease risk prediction models with decision models maximizing population net monetary benefit (NMB). Applied to rifampicin-resistant tuberculosis regimen selection in Moldova, both approaches outperform standard of care and fixed-threshold rules while accounting for training-data and parameter uncertainty."
+        "Develops probability-based and classification-based methods to integrate disease risk prediction models with decision models maximising population net monetary benefit (NMB). Applied to rifampicin-resistant tuberculosis regimen selection in Moldova, both approaches outperform standard of care and fixed-threshold rules while accounting for training-data and parameter uncertainty."
     },
     {
       year: 2025,
@@ -123,7 +102,7 @@ window.SITE_CONTENT = {
       authors:
         "Bridget J. Daley, M. Ni'Man, Mariana R. Neves, M. S. Bobby Huda, William Marsh, Norman E. Fenton, Graham A. Hitman, Scott McLachlan",
       venue: "Diabetic Medicine",
-      topics: ["Gestational Diabetes", "Decision Modeling"],
+      topics: ["Gestational Diabetes", "Decision Modelling"],
       paperUrl:
         "https://www.researchgate.net/publication/355866523_mHealth_Apps_for_Gestational_Diabetes_Mellitus_that_provide_Clinical_Decision_Support_or_Artificial_Intelligence_A_Scoping_Review",
       codeUrl: "",
@@ -146,7 +125,7 @@ window.SITE_CONTENT = {
       citation:
         "Kyrimi, E., McLachlan, S., Dube, K., Neves, M. R., Fahmi, A., & Fenton, N. (2021). A comprehensive scoping review of Bayesian networks in healthcare: Past, present and future. Artificial Intelligence in Medicine, 117, 102108.",
       abstract:
-        "Synthesizes 123 healthcare Bayesian network publications through a unified analytical framework, highlighting methodological gaps, presentation inconsistencies, and the divide between predictive accuracy and clinical utility."
+        "Synthesises 123 healthcare Bayesian network publications through a unified analytical framework, highlighting methodological gaps, presentation inconsistencies, and the divide between predictive accuracy and clinical utility."
     },
     {
       year: 2021,
@@ -155,7 +134,7 @@ window.SITE_CONTENT = {
       authors:
         "Evangelia Kyrimi, Kudakwashe Dube, Norman Fenton, Ali Fahmi, Mariana R. Neves, William Marsh, Scott McLachlan",
       venue: "Artificial Intelligence in Medicine",
-      topics: ["Bayesian Networks", "Decision Modeling"],
+      topics: ["Bayesian Networks", "Decision Modelling"],
       paperUrl: "https://pubmed.ncbi.nlm.nih.gov/34020755/",
       codeUrl: "",
       citation:
@@ -201,13 +180,13 @@ window.SITE_CONTENT = {
       authors: "Mariana R. Neves, D. W. R. Marsh",
       venue:
         "Conference on Artificial Intelligence in Medicine in Europe (AIME), Lecture Notes in Computer Science, pp. 292–297",
-      topics: ["Decision Modeling", "Bayesian Networks"],
+      topics: ["Decision Modelling", "Bayesian Networks"],
       paperUrl: "https://doi.org/10.1007/978-3-030-21642-9_37",
       codeUrl: "",
       citation:
         "Neves, M. R., & Marsh, D. W. R. (2019). Modelling the impact of AI for clinical decision support. In Artificial Intelligence in Medicine (AIME 2019), LNCS (pp. 292–297). Springer.",
       abstract:
-        "Argues for modelling the clinical impact of proposed AI decision-support systems during early development—beyond discrimination metrics like AUC—to better align model design with clinical pathways and justify formal impact studies."
+        "Argues for modelling the clinical impact of proposed AI decision-support systems during early development—beyond discrimination metrics such as AUC—to better align model design with clinical pathways and justify formal impact studies."
     },
     {
       year: 2016,
@@ -248,8 +227,8 @@ window.SITE_CONTENT = {
       year: "2025 – 2026",
       title: "DR-TB Risk Prediction & Cost-Effectiveness Decision Modelling",
       description:
-        "Python and R modelling pipeline integrating machine learning risk prediction models with extended decision trees and net monetary benefit (NMB) optimization to guide personalized treatment regimens for drug-resistant tuberculosis in Moldova.",
-      tags: ["Python", "R", "Decision Trees", "Cost-Effectiveness", "Calibration"],
+        "Python and R modelling pipeline integrating machine learning risk prediction models with extended decision trees and net monetary benefit (NMB) optimisation to guide personalised treatment regimens for drug-resistant tuberculosis in Moldova.",
+      tags: ["Python", "R", "Machine Learning", "Decision Trees", "Calibration"],
       links: [
         { label: "GitHub Repository", url: "https://github.com/marianarneves/DR-TB-Modelling" },
         { label: "Preprint (PMC)", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12363708/" }
@@ -261,7 +240,7 @@ window.SITE_CONTENT = {
       title: "Causal Dynamic Bayesian Networks for Gestational Diabetes",
       description:
         "Probabilistic graphical models developed with clinicians as part of the PAMBAYESIAN research programme to model longitudinal blood glucose control, treatment decisions, and maternal outcomes in gestational diabetes care.",
-      tags: ["Bayesian Networks", "Causal Inference", "Clinical AI", "Gestational Diabetes"],
+      tags: ["Bayesian Networks", "Causal Inference", "Probabilistic Modelling"],
       links: [
         { label: "Google Scholar", url: "https://scholar.google.com/citations?hl=en&user=-Qf0K5gAAAAJ" }
       ]
@@ -271,7 +250,7 @@ window.SITE_CONTENT = {
       year: "2019 – 2021",
       title: "Medical Idioms & Clinical AI Adoption Frameworks",
       description:
-        "Systematic methodology for constructing structured, explainable clinical Bayesian networks using reusable causal patterns ('medical idioms'), paired with a scoping analysis of barriers to frontline clinical adoption.",
+        "Systematic methodology for constructing structured, explainable Bayesian networks using reusable causal patterns ('medical idioms'), paired with a scoping analysis of barriers to frontline clinical adoption.",
       tags: ["Probabilistic Models", "Expert Elicitation", "Explainable AI"],
       links: [
         { label: "JBI Paper", url: "https://doi.org/10.1016/j.jbi.2020.103495" },
@@ -279,12 +258,12 @@ window.SITE_CONTENT = {
       ]
     },
     {
-      category: "Public Health & Policy",
+      category: "Public Policy & Applied Statistics",
       year: "2015 – Present",
       title: "Population Health Modelling & Policy Analytics",
       description:
         "Applied statistical and mathematical modelling for national public health decision-making at the UK Office for Health Improvement and Disparities (OHID / DHSC) and multidimensional socioeconomic indicator research at Ipea.",
-      tags: ["R", "SQL", "SAS", "Public Health", "Policy Analytics"],
+      tags: ["R", "SQL", "SAS", "Statistical Modelling", "Policy Analytics"],
       links: [
         {
           label: "Ipea Technical Note",
@@ -323,7 +302,7 @@ window.SITE_CONTENT = {
         organization: "Philip R. Lee Institute for Health Policy Studies, UCSF",
         location: "San Francisco, CA",
         detail:
-          "Research on risk prediction, health economic decision modeling, and data-driven methods for personalized clinical and health policy recommendations."
+          "Research in probabilistic modelling, risk prediction, machine learning, and decision-analytic methods for personalised recommendations under uncertainty."
       },
       {
         period: "2024 – 2025",
@@ -331,7 +310,7 @@ window.SITE_CONTENT = {
         organization: "Yale School of Public Health",
         location: "New Haven, CT",
         detail:
-          "Department of Health Policy and Management. Developed risk-informed decision modeling frameworks and cross-country validation studies for drug-resistant tuberculosis treatment."
+          "Department of Health Policy and Management. Developed risk-informed decision-modelling frameworks and cross-country external validation studies for drug-resistant tuberculosis."
       },
       {
         period: "Jan 2023 – Career Break",
@@ -392,10 +371,10 @@ window.SITE_CONTENT = {
       {
         group: "Modelling & Methods",
         items: [
-          "Bayesian Networks & Causal Inference",
-          "Clinical Risk Prediction & Calibration",
-          "Cost-Effectiveness & Decision Modeling",
-          "Mathematical & Statistical Modelling",
+          "Probabilistic Modelling & Bayesian Networks",
+          "Machine Learning & Risk Stratification",
+          "Decision Science & Cost-Effectiveness",
+          "Causal Inference & Uncertainty Analysis",
           "Time Series & Longitudinal Data"
         ]
       },
@@ -404,7 +383,7 @@ window.SITE_CONTENT = {
         items: [
           "R (statistical modelling & analysis)",
           "Python (ML & decision simulations)",
-          "SQL (healthcare & policy databases)",
+          "SQL (analytical databases)",
           "SAS",
           "Git & GitHub"
         ]
@@ -412,11 +391,11 @@ window.SITE_CONTENT = {
       {
         group: "Application Domains",
         items: [
-          "Clinical Decision Support Systems",
-          "Infectious Disease (DR-TB)",
-          "Maternal Health & Gestational Diabetes",
-          "Health Policy & Population Health",
-          "Data Science for Social Good"
+          "Decision Support under Uncertainty",
+          "Healthcare & Clinical Analytics",
+          "Infectious Disease Modelling",
+          "Public Health & Policy Analysis",
+          "Interdisciplinary Quantitative Research"
         ]
       }
     ]
