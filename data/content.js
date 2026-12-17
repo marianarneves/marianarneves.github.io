@@ -16,24 +16,22 @@ window.SITE_CONTENT = {
     name: "Mariana R. Neves",
     degree: "PhD",
     kicker: "Statistical Modelling · Machine Learning · Decision Science",
-    role: "Postdoctoral Researcher",
-    affiliation: "Philip R. Lee Institute for Health Policy Studies, University of California, San Francisco",
-    affiliationUrl: "https://healthpolicy.ucsf.edu/profile/mariana-neves",
-    location: "San Francisco, CA",
-    office: "490 Illinois Street, Floor 7 · San Francisco, CA 94158",
-    email: "mariana.raniereneves@ucsf.edu",
+    role: "Incoming Postdoctoral Researcher",
+    affiliation: "Computational Oncology Group, Imperial College London",
+    affiliationUrl:
+      "https://www.imperial.ac.uk/department-surgery-cancer/research/cancer/groups/computational-oncology/",
+    location: "London, UK",
+    office: "London, UK",
+    email: "marianaraniere@gmail.com",
     // Compact headshot displayed next to your name in the Hero section.
     photo: "assets/img/profile.jpg",
     photoAlt: "Portrait of Mariana R. Neves",
     cvPdf: "assets/files/CV_marianaraniere_extended.pdf",
-    summary:
-      "I develop and evaluate probabilistic models, machine learning frameworks, and decision-analytic methods for prediction, risk stratification, and decision support under uncertainty.",
     links: {
       scholar: "https://scholar.google.com/citations?hl=en&user=-Qf0K5gAAAAJ",
       researchgate: "https://www.researchgate.net/profile/Mariana-Neves-5",
       github: "https://github.com/marianarneves",
       linkedin: "https://www.linkedin.com/in/marianaraniere/",
-      ucsf: "https://healthpolicy.ucsf.edu/profile/mariana-neves",
       twitter: "https://x.com/mariana_raniere"
     }
   },
@@ -100,13 +98,12 @@ window.SITE_CONTENT = {
         "mHealth apps for gestational diabetes mellitus that provide clinical decision support or artificial intelligence: A scoping review",
       authors:
         "Bridget J. Daley, M. Ni'Man, Mariana R. Neves, M. S. Bobby Huda, William Marsh, Norman E. Fenton, Graham A. Hitman, Scott McLachlan",
-      venue: "Diabetic Medicine",
+      venue: "Diabetic Medicine, 39(1), e14735",
       topics: ["Gestational Diabetes", "Decision Modelling"],
-      paperUrl:
-        "https://www.researchgate.net/publication/355866523_mHealth_Apps_for_Gestational_Diabetes_Mellitus_that_provide_Clinical_Decision_Support_or_Artificial_Intelligence_A_Scoping_Review",
+      paperUrl: "https://doi.org/10.1111/dme.14735",
       codeUrl: "",
       citation:
-        "Daley, B. J., Ni'Man, M., Neves, M. R., Huda, M. S. B., Marsh, W., Fenton, N. E., Hitman, G. A., & McLachlan, S. (2022). mHealth apps for gestational diabetes mellitus that provide clinical decision support or artificial intelligence: A scoping review. Diabetic Medicine. https://doi.org/10.1111/dme.14735",
+        "Daley, B. J., Ni'Man, M., Neves, M. R., Huda, M. S. B., Marsh, W., Fenton, N. E., Hitman, G. A., & McLachlan, S. (2022). mHealth apps for gestational diabetes mellitus that provide clinical decision support or artificial intelligence: A scoping review. Diabetic Medicine, 39(1), e14735. https://doi.org/10.1111/dme.14735",
       abstract:
         "Reviews mHealth applications designed for gestational diabetes management that incorporate AI or clinical decision support, mapping maturity, clinical pathway coverage, and key barriers limiting routine clinical adoption."
     },
@@ -117,9 +114,9 @@ window.SITE_CONTENT = {
         "A comprehensive scoping review of Bayesian networks in healthcare: Past, present and future",
       authors:
         "Evangelia Kyrimi, Scott McLachlan, Kudakwashe Dube, Mariana R. Neves, Ali Fahmi, Norman Fenton",
-      venue: "Artificial Intelligence in Medicine",
+      venue: "Artificial Intelligence in Medicine, 117, 102108",
       topics: ["Bayesian Networks"],
-      paperUrl: "https://pubmed.ncbi.nlm.nih.gov/34127238/",
+      paperUrl: "https://doi.org/10.1016/j.artmed.2021.102108",
       codeUrl: "",
       citation:
         "Kyrimi, E., McLachlan, S., Dube, K., Neves, M. R., Fahmi, A., & Fenton, N. (2021). A comprehensive scoping review of Bayesian networks in healthcare: Past, present and future. Artificial Intelligence in Medicine, 117, 102108.",
@@ -132,9 +129,9 @@ window.SITE_CONTENT = {
       title: "Bayesian networks in healthcare: What is preventing their adoption?",
       authors:
         "Evangelia Kyrimi, Kudakwashe Dube, Norman Fenton, Ali Fahmi, Mariana R. Neves, William Marsh, Scott McLachlan",
-      venue: "Artificial Intelligence in Medicine",
+      venue: "Artificial Intelligence in Medicine, 116, 102079",
       topics: ["Bayesian Networks", "Decision Modelling"],
-      paperUrl: "https://pubmed.ncbi.nlm.nih.gov/34020755/",
+      paperUrl: "https://doi.org/10.1016/j.artmed.2021.102079",
       codeUrl: "",
       citation:
         "Kyrimi, E., Dube, K., Fenton, N., Fahmi, A., Neves, M. R., Marsh, W., & McLachlan, S. (2021). Bayesian networks in healthcare: What is preventing their adoption? Artificial Intelligence in Medicine, 116, 102079.",
@@ -150,10 +147,10 @@ window.SITE_CONTENT = {
         "Mariana R. Neves, Bridget J. Daley, Graham A. Hitman, M. S. Bobby Huda, Scott McLachlan, Sarah Finer, William Marsh",
       venue: "IEEE 9th International Conference on Healthcare Informatics (ICHI)",
       topics: ["Bayesian Networks", "Gestational Diabetes"],
-      paperUrl: "https://scholar.google.com/citations?hl=en&user=-Qf0K5gAAAAJ",
+      paperUrl: "https://doi.org/10.1109/ICHI52183.2021.00018",
       codeUrl: "",
       citation:
-        "Neves, M. R., Daley, B. J., Hitman, G. A., Huda, M. S. B., McLachlan, S., Finer, S., & Marsh, W. (2021). Causal dynamic Bayesian networks for the management of glucose control in gestational diabetes. In 2021 IEEE 9th International Conference on Healthcare Informatics (ICHI).",
+        "Neves, M. R., Daley, B. J., Hitman, G. A., Huda, M. S. B., McLachlan, S., Finer, S., & Marsh, W. (2021). Causal dynamic Bayesian networks for the management of glucose control in gestational diabetes. In 2021 IEEE 9th International Conference on Healthcare Informatics (ICHI). https://doi.org/10.1109/ICHI52183.2021.00018",
       abstract:
         "Introduces a causal dynamic Bayesian network designed to model longitudinal blood glucose control and treatment adjustments during gestational diabetes care, supporting transparent clinical decision-making over time."
     },
@@ -207,15 +204,16 @@ window.SITE_CONTENT = {
 
   theses: [
     {
-      year: 2022,
+      year: 2021,
       degree: "PhD Thesis",
-      title: "Bayesian Networks with a case study in Gestational Diabetes",
+      title:
+        "Decision Support for the Diagnosis and Management of Chronic Conditions using Bayesian Networks: Gestational Diabetes",
       institution: "Queen Mary University of London (QMUL)"
     },
     {
       year: 2015,
       degree: "MSc Dissertation",
-      title: "Modelos para séries temporais de dados circulares",
+      title: "Models for Temporal Series of Circular Data",
       institution: "Instituto de Matemática, Universidade Federal do Rio de Janeiro (UFRJ)"
     }
   ],
@@ -223,7 +221,7 @@ window.SITE_CONTENT = {
   projects: [
     {
       category: "Open-Source Research Code",
-      year: "2025 – 2026",
+      year: "2024 – 2026",
       title: "DR-TB Risk Prediction & Cost-Effectiveness Decision Modelling",
       description:
         "Python and R modelling pipeline integrating machine learning risk prediction models with extended decision trees and net monetary benefit (NMB) optimisation to guide personalised treatment regimens for drug-resistant tuberculosis in Moldova.",
@@ -235,13 +233,13 @@ window.SITE_CONTENT = {
     },
     {
       category: "Doctoral Research · QMUL",
-      year: "2018 – 2022",
+      year: "2017 – 2021",
       title: "Causal Dynamic Bayesian Networks for Gestational Diabetes",
       description:
         "Probabilistic graphical models developed with clinicians as part of the PAMBAYESIAN research programme to model longitudinal blood glucose control, treatment decisions, and maternal outcomes in gestational diabetes care.",
       tags: ["Bayesian Networks", "Causal Inference", "Probabilistic Modelling"],
       links: [
-        { label: "Google Scholar", url: "https://scholar.google.com/citations?hl=en&user=-Qf0K5gAAAAJ" }
+        { label: "IEEE ICHI Paper", url: "https://doi.org/10.1109/ICHI52183.2021.00018" }
       ]
     },
     {
@@ -253,15 +251,15 @@ window.SITE_CONTENT = {
       tags: ["Probabilistic Models", "Expert Elicitation", "Explainable AI"],
       links: [
         { label: "JBI Paper", url: "https://doi.org/10.1016/j.jbi.2020.103495" },
-        { label: "AIIM Review", url: "https://pubmed.ncbi.nlm.nih.gov/34127238/" }
+        { label: "AIIM Review", url: "https://doi.org/10.1016/j.artmed.2021.102108" }
       ]
     },
     {
       category: "Public Policy & Applied Statistics",
-      year: "2015 – Present",
+      year: "2015 – 2025",
       title: "Population Health Modelling & Policy Analytics",
       description:
-        "Applied statistical and mathematical modelling for national public health decision-making at the UK Office for Health Improvement and Disparities (OHID / DHSC) and multidimensional socioeconomic indicator research at Ipea.",
+        "Applied statistical and mathematical modelling for national public health policy at the UK Department of Health and Social Care (OHID), court demand modelling at the UK Ministry of Justice, and multidimensional socioeconomic indicators at Ipea.",
       tags: ["R", "SQL", "SAS", "Statistical Modelling", "Policy Analytics"],
       links: [
         {
@@ -274,58 +272,88 @@ window.SITE_CONTENT = {
 
   teaching: [
     {
-      role: "Teaching Fellow",
+      role: "Teaching Fellow (Part-time)",
       institution: "Queen Mary University of London (QMUL)",
       location: "London, UK",
-      period: "Feb 2021 – Present (Part-time)",
+      period: "Feb 2021 – Jul 2023",
       description:
-        "Delivering university-level teaching, tutorials, and student supervision across computer science, statistics, and quantitative data modelling topics.",
-      topics: ["Statistics & Probability", "Data Science", "Quantitative Modelling", "Student Supervision"]
+        "Served as an academic adviser for Level 7 apprentices on the Master's Digital and Technology Solutions Specialist programme, supporting academic and professional development.",
+      topics: ["Academic Advising", "Level 7 Master's Apprenticeships", "Data & Digital Solutions"]
     },
     {
-      role: "Lecturer",
+      role: "Teaching Assistant",
+      institution: "Queen Mary University of London (QMUL)",
+      location: "London, UK",
+      period: "Jan 2018 – Jun 2022",
+      description:
+        "Supported postgraduate and undergraduate teaching across Risk and Decision-Making for Data Science and AI, Statistics for AI and Data Science, Bayesian Decision and Risk Analysis, Applied Statistics, and Probability and Matrices.",
+      topics: [
+        "Risk & Decision-Making for AI",
+        "Bayesian Decision & Risk Analysis",
+        "Applied Statistics",
+        "Probability & Matrices"
+      ]
+    },
+    {
+      role: "Lecturer & Teaching Assistant",
       institution: "Federal University of Rio de Janeiro (UFRJ)",
       location: "Rio de Janeiro, Brazil",
-      period: "Mar 2015 – Jan 2017",
+      period: "Mar 2013 – Jan 2017",
       description:
-        "Taught undergraduate courses in probability and statistics within the Institute of Mathematics, supporting students in statistical reasoning and applied data analysis.",
-      topics: ["Undergraduate Statistics", "Probability Theory", "Applied Data Analysis"]
+        "Delivered undergraduate statistics courses for BSc students across Psychology, Business, and Accounting, and supported undergraduate modules in Statistical Inference and Regression Analysis.",
+      topics: ["Undergraduate Statistics", "Statistical Inference", "Regression Analysis"]
     }
   ],
 
   cv: {
     experience: [
       {
-        period: "2025 – Present",
-        role: "Postdoctoral Researcher",
-        organization: "Philip R. Lee Institute for Health Policy Studies, UCSF",
-        location: "San Francisco, CA",
-        detail:
-          "Research in probabilistic modelling, risk prediction, machine learning, and decision-analytic methods for personalised recommendations under uncertainty."
-      },
-      {
-        period: "2024 – 2025",
-        role: "Postdoctoral Associate",
-        organization: "Yale School of Public Health",
-        location: "New Haven, CT",
-        detail:
-          "Department of Health Policy and Management. Developed risk-informed decision-modelling frameworks and cross-country external validation studies for drug-resistant tuberculosis."
-      },
-      {
-        period: "Jan 2023 – Career Break",
-        role: "Senior Mathematical Modeller",
-        organization: "Office for Health Improvement and Disparities (OHID), DHSC",
+        period: "Incoming",
+        role: "Incoming Postdoctoral Researcher",
+        organization: "Computational Oncology Group, Imperial College London",
         location: "London, UK",
         detail:
-          "Applied statistical and mathematical modelling to investigate population health challenges and inform national UK public health policy."
+          "Joining the Computational Oncology Group to develop statistical, machine learning, and computational methods for clinical decision-making in oncology."
       },
       {
-        period: "Feb 2021 – Present",
-        role: "Teaching Fellow",
+        period: "Nov 2025 – Nov 2026",
+        role: "Postdoctoral Associate",
+        organization: "University of California, San Francisco (UCSF)",
+        location: "San Francisco, USA",
+        detail:
+          "Developed statistical and machine learning models integrating predictive analytics with decision-analytic frameworks, focusing on interpretable and explainable methods for clinical and public health decisions."
+      },
+      {
+        period: "Jan 2024 – Oct 2025",
+        role: "Postdoctoral Associate",
+        organization: "Yale School of Public Health",
+        location: "New Haven, USA",
+        detail:
+          "Designed decision-analytic frameworks combining machine learning and cost-effectiveness analysis to optimise personalised treatment strategies for rifampicin-resistant tuberculosis under diagnostic uncertainty."
+      },
+      {
+        period: "Jan 2023 – Oct 2025",
+        role: "Senior Mathematical Modeller",
+        organization: "Department of Health and Social Care (OHID)",
+        location: "London, UK",
+        detail:
+          "Developed predictive models, Bayesian hierarchical models, and non-communicable disease simulation frameworks to evaluate health policies and inequalities in Healthy Life Expectancy across England."
+      },
+      {
+        period: "Dec 2021 – Jan 2023",
+        role: "Higher Statistical Officer & Statistical Officer",
+        organization: "Ministry of Justice",
+        location: "London, UK",
+        detail:
+          "Supported large-scale court demand modelling for capacity planning, led automated R publication pipelines, supported the transition from SAS to R, and quality-assured official statistics."
+      },
+      {
+        period: "Feb 2021 – Jul 2023",
+        role: "Teaching Fellow (Part-time)",
         organization: "Queen Mary University of London (QMUL)",
         location: "London, UK",
         detail:
-          "Part-time academic teaching, seminars, and mentorship in quantitative methods and computer science."
+          "Academic adviser for Level 7 apprentices on the Master's Digital and Technology Solutions Specialist programme."
       },
       {
         period: "Mar 2015 – Sep 2017",
@@ -333,37 +361,40 @@ window.SITE_CONTENT = {
         organization: "Institute for Applied Economic Research (Ipea)",
         location: "Rio de Janeiro, Brazil",
         detail:
-          "Statistical modelling and multidimensional indicator construction supporting national public security and education policy analysis."
+          "Quantitative research and statistical modelling informing public policy on education, crime reduction, and demographic analysis."
       },
       {
         period: "Mar 2015 – Jan 2017",
         role: "Lecturer",
         organization: "Federal University of Rio de Janeiro (UFRJ)",
         location: "Rio de Janeiro, Brazil",
-        detail: "Undergraduate instruction in statistics and probability."
+        detail: "Delivered undergraduate statistics courses across Psychology, Business, and Accounting."
       }
     ],
     education: [
       {
-        period: "2021",
+        period: "2017 – 2021",
         degree: "PhD in Computer Science",
         institution: "Queen Mary University of London (QMUL)",
         location: "London, UK",
-        detail: "Thesis: Bayesian Networks with a case study in Gestational Diabetes."
+        detail:
+          "Thesis: Decision Support for the Diagnosis and Management of Chronic Conditions using Bayesian Networks: Gestational Diabetes. Supervisors: Dr William Marsh, Prof Norman Fenton."
       },
       {
-        period: "2015",
+        period: "2013 – 2015",
         degree: "MSc in Statistics",
         institution: "Federal University of Rio de Janeiro (UFRJ)",
         location: "Rio de Janeiro, Brazil",
-        detail: "Dissertation: Modelos para séries temporais de dados circulares."
+        detail:
+          "Dissertation: Models for Temporal Series of Circular Data. Supervisor: Dr Mariane Branco Alves."
       },
       {
-        period: "2012",
+        period: "2007 – 2014",
         degree: "BSc in Statistics",
         institution: "Federal University of Rio de Janeiro (UFRJ)",
         location: "Rio de Janeiro, Brazil",
-        detail: "Foundations in mathematical statistics, probability, and stochastic processes."
+        detail:
+          "Project: Computational Methods in Bayesian Inference Applied to Dynamic Generalised Linear Models. Supervisor: Dr Mariane Branco Alves."
       }
     ],
     skills: [
@@ -374,13 +405,13 @@ window.SITE_CONTENT = {
           "Machine Learning & Risk Stratification",
           "Decision Science & Cost-Effectiveness",
           "Causal Inference & Uncertainty Analysis",
-          "Time Series & Longitudinal Data"
+          "Bayesian Hierarchical & Time Series Models"
         ]
       },
       {
         group: "Programming & Tools",
         items: [
-          "R (statistical modelling & analysis)",
+          "R (statistical modelling & automated pipelines)",
           "Python (ML & decision simulations)",
           "SQL (analytical databases)",
           "SAS",
@@ -391,7 +422,7 @@ window.SITE_CONTENT = {
         group: "Application Domains",
         items: [
           "Decision Support under Uncertainty",
-          "Healthcare & Clinical Analytics",
+          "Computational Oncology & Clinical Analytics",
           "Infectious Disease Modelling",
           "Public Health & Policy Analysis",
           "Interdisciplinary Quantitative Research"

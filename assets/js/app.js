@@ -94,9 +94,6 @@
       )}" target="_blank" rel="noopener noreferrer">${escapeHtml(profile.affiliation)}</a>`;
     }
 
-    const summary = document.getElementById("hero-summary");
-    if (summary) summary.textContent = profile.summary;
-
     const emailCta = document.getElementById("hero-email-cta");
     if (emailCta && profile.email) {
       emailCta.href = `mailto:${profile.email}`;
@@ -486,26 +483,6 @@
       addrEl.innerHTML = `${escapeHtml(profile.affiliation)}<br />${escapeHtml(
         profile.office
       )} · <a href="mailto:${escapeHtml(profile.email)}">${escapeHtml(profile.email)}</a>`;
-    }
-
-    const linksEl = document.getElementById("footer-links");
-    if (linksEl) {
-      const footerItems = [
-        { label: "Google Scholar", href: profile.links.scholar },
-        { label: "ResearchGate", href: profile.links.researchgate },
-        { label: "GitHub", href: profile.links.github },
-        { label: "LinkedIn", href: profile.links.linkedin },
-        { label: "UCSF", href: profile.links.ucsf }
-      ].filter((l) => l.href);
-
-      linksEl.innerHTML = footerItems
-        .map(
-          (l) =>
-            `<a href="${escapeHtml(l.href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(
-              l.label
-            )}</a>`
-        )
-        .join("");
     }
 
     const copyEl = document.getElementById("footer-copyright");

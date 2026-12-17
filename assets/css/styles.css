@@ -336,7 +336,7 @@ input:focus-visible {
   display: flex;
   align-items: center;
   gap: 28px;
-  margin-bottom: 24px;
+  margin-bottom: 28px;
 }
 
 .hero-photo-slot {
@@ -404,14 +404,6 @@ input:focus-visible {
 .hero-affiliation a:hover {
   color: var(--accent-teal);
   text-decoration-color: var(--accent-teal);
-}
-
-.hero-summary {
-  font-size: 1.04rem;
-  line-height: 1.76;
-  color: var(--ink-secondary);
-  margin: 0 0 28px;
-  max-width: 64ch;
 }
 
 .hero-cta-row {
