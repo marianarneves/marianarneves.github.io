@@ -123,188 +123,26 @@
         .join("");
     }
 
-    renderHeroVisual(profile);
+    renderAboutPhoto(profile);
   }
 
-  function renderHeroVisual(profile) {
-    const container = document.getElementById("hero-visual");
-    if (!container) return;
+  function renderAboutPhoto(profile) {
+    const slot = document.getElementById("about-photo-slot");
+    if (!slot) return;
 
     if (profile.photo) {
-      container.innerHTML = `
-        <figure class="portrait-frame">
-          <img src="${escapeHtml(profile.photo)}" alt="${escapeHtml(
-        profile.photoAlt || profile.name
-      )}" class="portrait-img" />
-          ${
-            profile.photoCaption
-              ? `<figcaption class="portrait-caption">${escapeHtml(profile.photoCaption)}</figcaption>`
-              : ""
-          }
+      slot.innerHTML = `
+        <figure class="about-portrait">
+          <img
+            src="${escapeHtml(profile.photo)}"
+            alt="${escapeHtml(profile.photoAlt || profile.name)}"
+            class="about-portrait-img"
+          />
         </figure>
       `;
-      return;
+    } else {
+      slot.innerHTML = "";
     }
-
-    const nodeDetails = {
-      patient: {
-        title: "Patient & Population Profile",
-        desc: "Observable clinical history, biomarkers, and demographic covariates captured at the point of care."
-      },
-      risk: {
-        title: "Bayesian / Risk Prediction Model",
-        desc: "Estimates calibrated disease or resistance probabilities while explicitly propagating training uncertainty."
-      },
-      uncertainty: {
-        title: "Clinical & Parameter Evidence",
-        desc: "Expert-elicited causal structure (medical idioms), treatment efficacy, toxicity, and cost parameters."
-      },
-      decision: {
-        title: "Personalized Treatment Decision",
-        desc: "Influence-diagram decision node selecting the regimen that maximizes expected clinical and economic value."
-      },
-      outcome: {
-        title: "Health & Cost Outcomes (NMB)",
-        desc: "Evaluates downstream patient utility and resource trade-offs via Net Monetary Benefit and population impact."
-      }
-    };
-
-    container.innerHTML = `
-      <div class="editorial-plate" role="region" aria-label="Interactive research framework diagram">
-        <div class="plate-header">
-          <span class="plate-label">Fig. 1 · Decision Framework</span>
-          <span class="plate-hint">Click or hover a node</span>
-        </div>
-
-        <svg class="dag-svg" viewBox="0 0 420 245" role="img" aria-label="Influence diagram connecting Patient Profile, Risk Model, Clinical Evidence, Treatment Decision, and Health and Cost Outcomes">
-          <defs>
-            <marker id="dag-arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-              <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="rgba(29, 35, 32, 0.45)"></path>
-            </marker>
-            <marker id="dag-arrow-active" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-              <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1a5b59"></path>
-            </marker>
-          </defs>
-
-          <!-- Directed Causal & Information Edges -->
-          <path class="dag-edge" data-from="patient" data-to="risk" d="M 118 68 C 145 68, 152 68, 174 68" marker-end="url(#dag-arrow)" />
-          <path class="dag-edge" data-from="patient" data-to="outcome" d="M 108 86 C 172 130, 250 134, 316 174" marker-end="url(#dag-arrow)" />
-          <path class="dag-edge" data-from="risk" data-to="decision" d="M 278 68 C 296 68, 302 68, 316 68" marker-end="url(#dag-arrow)" />
-          <path class="dag-edge" data-from="uncertainty" data-to="risk" d="M 176 158 C 192 138, 204 118, 214 98" marker-end="url(#dag-arrow)" />
-          <path class="dag-edge" data-from="uncertainty" data-to="outcome" d="M 206 184 L 304 184" marker-end="url(#dag-arrow)" />
-          <path class="dag-edge" data-from="decision" data-to="outcome" d="M 358 98 L 358 148" marker-end="url(#dag-arrow)" />
-
-          <!-- Node: Patient Profile (Chance Oval) -->
-          <g class="dag-node" data-node="patient" data-kind="chance" tabindex="0" role="button" aria-label="Patient and Population Profile">
-            <ellipse class="dag-node-shape" cx="68" cy="68" rx="52" ry="30"></ellipse>
-            <text class="dag-node-label" x="68" y="65" text-anchor="middle">Patient</text>
-            <text class="dag-node-sub" x="68" y="79" text-anchor="middle">covariates</text>
-          </g>
-
-          <!-- Node: Risk Prediction / BN (Chance Oval) -->
-          <g class="dag-node" data-node="risk" data-kind="chance" tabindex="0" role="button" aria-label="Bayesian and Risk Prediction Model">
-            <ellipse class="dag-node-shape" cx="226" cy="68" rx="52" ry="30"></ellipse>
-            <text class="dag-node-label" x="226" y="65" text-anchor="middle">Risk Model</text>
-            <text class="dag-node-sub" x="226" y="79" text-anchor="middle">P(disease | x)</text>
-          </g>
-
-          <!-- Node: Decision (Influence Diagram Square) -->
-          <g class="dag-node" data-node="decision" data-kind="decision" tabindex="0" role="button" aria-label="Personalized Treatment Decision">
-            <rect class="dag-node-shape" x="318" y="40" width="80" height="56" rx="4"></rect>
-            <text class="dag-node-label" x="358" y="65" text-anchor="middle">Decision</text>
-            <text class="dag-node-sub" x="358" y="79" text-anchor="middle">regimen a*</text>
-          </g>
-
-          <!-- Node: Clinical Evidence & Uncertainty (Chance Oval) -->
-          <g class="dag-node" data-node="uncertainty" data-kind="chance" tabindex="0" role="button" aria-label="Clinical and Parameter Evidence">
-            <ellipse class="dag-node-shape" cx="152" cy="184" rx="54" ry="28"></ellipse>
-            <text class="dag-node-label" x="152" y="181" text-anchor="middle">Evidence</text>
-            <text class="dag-node-sub" x="152" y="195" text-anchor="middle">idioms &amp; priors</text>
-          </g>
-
-          <!-- Node: Utility / NMB (Influence Diagram Diamond) -->
-          <g class="dag-node" data-node="outcome" data-kind="utility" tabindex="0" role="button" aria-label="Health and Cost Outcomes">
-            <polygon class="dag-node-shape" points="358,150 408,184 358,218 308,184"></polygon>
-            <text class="dag-node-label" x="358" y="181" text-anchor="middle">Value</text>
-            <text class="dag-node-sub" x="358" y="195" text-anchor="middle">E[NMB]</text>
-          </g>
-        </svg>
-
-        <div class="plate-caption" id="dag-caption">
-          <strong>Influence Diagram:</strong> Linking probabilistic risk models with clinical decisions to maximize population health and economic value.
-        </div>
-      </div>
-    `;
-
-    const nodes = container.querySelectorAll(".dag-node");
-    const edges = container.querySelectorAll(".dag-edge");
-    const caption = container.querySelector("#dag-caption");
-
-    function activateNode(nodeId) {
-      nodes.forEach((n) => {
-        const id = n.getAttribute("data-node");
-        const isConnected =
-          id === nodeId ||
-          Array.from(edges).some(
-            (e) =>
-              (e.getAttribute("data-from") === nodeId && e.getAttribute("data-to") === id) ||
-              (e.getAttribute("data-to") === nodeId && e.getAttribute("data-from") === id)
-          );
-        n.classList.toggle("is-active", id === nodeId);
-        n.classList.toggle("is-dimmed", !isConnected);
-      });
-
-      edges.forEach((e) => {
-        const connected =
-          e.getAttribute("data-from") === nodeId || e.getAttribute("data-to") === nodeId;
-        e.classList.toggle("is-highlighted", connected);
-        e.classList.toggle("is-dimmed", !connected);
-        e.setAttribute("marker-end", connected ? "url(#dag-arrow-active)" : "url(#dag-arrow)");
-      });
-
-      const info = nodeDetails[nodeId];
-      if (info && caption) {
-        caption.innerHTML = `<strong>${escapeHtml(info.title)}:</strong> ${escapeHtml(info.desc)}`;
-      }
-    }
-
-    function resetDiagram() {
-      nodes.forEach((n) => n.classList.remove("is-active", "is-dimmed"));
-      edges.forEach((e) => {
-        e.classList.remove("is-highlighted", "is-dimmed");
-        e.setAttribute("marker-end", "url(#dag-arrow)");
-      });
-      if (caption) {
-        caption.innerHTML =
-          "<strong>Influence Diagram:</strong> Linking probabilistic risk models with clinical decisions to maximize population health and economic value.";
-      }
-    }
-
-    let pinnedNode = null;
-    nodes.forEach((node) => {
-      const id = node.getAttribute("data-node");
-      node.addEventListener("mouseenter", () => {
-        if (!pinnedNode) activateNode(id);
-      });
-      node.addEventListener("mouseleave", () => {
-        if (!pinnedNode) resetDiagram();
-      });
-      node.addEventListener("click", () => {
-        if (pinnedNode === id) {
-          pinnedNode = null;
-          resetDiagram();
-        } else {
-          pinnedNode = id;
-          activateNode(id);
-        }
-      });
-      node.addEventListener("keydown", (event) => {
-        if (event.key === "Enter" || event.key === " ") {
-          event.preventDefault();
-          node.click();
-        }
-      });
-    });
   }
 
   /* ------------------------------------------------------------------------

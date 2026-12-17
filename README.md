@@ -7,7 +7,7 @@ Source for [marianarneves.github.io](https://marianarneves.github.io/), a lightw
 - `data/content.js` — **All site content** (bio, affiliations, links, publications, theses, projects, teaching, and CV). Edit this single file to update the site.
 - `index.html` — Page structure and SEO metadata.
 - `assets/css/styles.css` — Warm editorial academic design system and print-friendly CV styles.
-- `assets/js/app.js` — Client-side rendering, publication topic filtering/search, citation copy, and interactive causal influence diagram.
+- `assets/js/app.js` — Client-side rendering, publication topic filtering/search, and citation copy.
 - `about/`, `cv/`, `publications/`, `teaching/` — Redirect stubs preserving legacy AcademicPages URLs.
 
 ## How to Update
@@ -15,11 +15,11 @@ Source for [marianarneves.github.io](https://marianarneves.github.io/), a lightw
 ### Edit bio, papers, projects, teaching, or CV
 Open `data/content.js` (directly on GitHub or locally), edit the relevant entry, and commit. GitHub Pages publishes automatically within a minute.
 
-### Add a headshot photo
+### Add or update your headshot photo
 1. Add your image to `assets/img/` (for example, `assets/img/profile.jpg`).
 2. In `data/content.js`, set `profile.photo` to `"assets/img/profile.jpg"`.
 
-When `profile.photo` is blank, the hero displays an interactive causal decision-modeling influence diagram.
+It renders as a compact (`152×152px`) portrait next to the **About** section.
 
 ## Preview Locally
 

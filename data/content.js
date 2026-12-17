@@ -22,8 +22,8 @@ window.SITE_CONTENT = {
     location: "San Francisco, CA",
     office: "490 Illinois Street, Floor 7 · San Francisco, CA 94158",
     email: "mariana.raniereneves@ucsf.edu",
-    // Leave blank to display the interactive research framework diagram in the hero.
-    // Set to e.g. "assets/img/profile.jpg" when you add your headshot.
+    // Compact headshot displayed beside the About section.
+    // Set to e.g. "assets/img/profile.jpg" once added.
     photo: "",
     photoAlt: "Portrait of Mariana R. Neves",
     photoCaption: "Mariana R. Neves, PhD — San Francisco, CA",
