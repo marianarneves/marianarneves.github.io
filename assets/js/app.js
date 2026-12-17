@@ -101,28 +101,6 @@
     if (emailCta && profile.email) {
       emailCta.href = `mailto:${profile.email}`;
     }
-
-    const profileBar = document.getElementById("hero-profile-links");
-    if (profileBar) {
-      const barItems = [
-        { key: "scholar", label: "Google Scholar", href: profile.links.scholar },
-        { key: "researchgate", label: "ResearchGate", href: profile.links.researchgate },
-        { key: "github", label: "GitHub", href: profile.links.github },
-        { key: "linkedin", label: "LinkedIn", href: profile.links.linkedin },
-        { key: "ucsf", label: "UCSF Profile", href: profile.links.ucsf }
-      ].filter((item) => item.href);
-
-      profileBar.innerHTML = barItems
-        .map(
-          (item) => `
-          <a href="${escapeHtml(item.href)}" target="_blank" rel="noopener noreferrer" class="profile-link-item">
-            ${ICONS[item.key]}
-            <span>${escapeHtml(item.label)}</span>
-          </a>`
-        )
-        .join("");
-    }
-
   }
 
   /* ------------------------------------------------------------------------
@@ -495,9 +473,9 @@
         .join("");
     }
 
-    const printBtn = document.getElementById("print-cv-btn");
-    if (printBtn) {
-      printBtn.addEventListener("click", () => window.print());
+    const downloadBtn = document.getElementById("download-cv-btn");
+    if (downloadBtn && data.profile.cvPdf) {
+      downloadBtn.href = data.profile.cvPdf;
     }
   }
 

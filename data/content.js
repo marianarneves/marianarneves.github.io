@@ -25,6 +25,7 @@ window.SITE_CONTENT = {
     // Compact headshot wrapped by the About text.
     photo: "assets/img/profile.jpg",
     photoAlt: "Portrait of Mariana R. Neves",
+    cvPdf: "assets/files/CV_marianaraniere_extended.pdf",
     summary:
       "I develop and evaluate probabilistic models, machine learning frameworks, and decision-analytic methods for prediction, risk stratification, and decision support under uncertainty.",
     links: {
