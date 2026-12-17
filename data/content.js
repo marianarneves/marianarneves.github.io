@@ -39,9 +39,7 @@ window.SITE_CONTENT = {
 
   about: {
     paragraphs: [
-      "I am a researcher in statistical and computational methods with training in Statistics (BSc, MSc) and Computer Science (PhD). My work centres on statistical modelling, machine learning, and decision science.",
-      "I develop and evaluate analytical frameworks for prediction, risk stratification, and decision support under uncertainty. While healthcare has been my primary application domain, my research is driven by methodological innovation, interdisciplinary collaboration, and the rigorous application of quantitative methods to complex real-world problems.",
-      "I am currently a Postdoctoral Researcher at the Philip R. Lee Institute for Health Policy Studies at the University of California, San Francisco (UCSF). Previously, I was a Postdoctoral Associate at the Yale School of Public Health, a Senior Mathematical Modeller at the UK Department of Health and Social Care (OHID), and a Teaching Fellow at Queen Mary University of London (QMUL), where I completed my PhD following my BSc and MSc in Statistics at the Federal University of Rio de Janeiro (UFRJ)."
+      "I am a researcher in statistical and computational methods with training in Statistics (BSc, MSc) and Computer Science (PhD). My work centres on statistical modelling, machine learning, and decision science. I develop and evaluate analytical frameworks for prediction, risk stratification, and decision support under uncertainty. While healthcare has been my primary application domain, my research is driven by methodological innovation, interdisciplinary collaboration, and the rigorous application of quantitative methods to complex real-world problems."
     ]
   },
 
