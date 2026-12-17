@@ -101,36 +101,33 @@
     if (emailCta && profile.email) {
       emailCta.href = `mailto:${profile.email}`;
     }
+
+    const photoSlot = document.getElementById("hero-photo-slot");
+    if (photoSlot) {
+      photoSlot.innerHTML = profile.photo
+        ? `
+          <figure class="hero-portrait">
+            <img
+              src="${escapeHtml(profile.photo)}"
+              alt="${escapeHtml(profile.photoAlt || profile.name)}"
+              class="hero-portrait-img"
+            />
+          </figure>`
+        : "";
+    }
   }
 
   /* ------------------------------------------------------------------------
-     2. About Section (Compact Portrait + Wrapped Prose)
+     2. About Section
      ------------------------------------------------------------------------ */
   function renderAbout() {
     const container = document.getElementById("about-content");
     if (!container) return;
 
-    const { profile, about } = data;
-    const photoHtml = profile.photo
-      ? `
-        <figure class="about-portrait">
-          <img
-            src="${escapeHtml(profile.photo)}"
-            alt="${escapeHtml(profile.photoAlt || profile.name)}"
-            class="about-portrait-img"
-          />
-        </figure>
-      `
-      : "";
-
-    const paragraphsHtml = (about.paragraphs || [])
-      .map(
-        (p, idx) =>
-          `<p${idx === 0 ? ' class="bio-lead"' : ""}>${escapeHtml(p)}</p>`
-      )
+    const { about } = data;
+    container.innerHTML = (about.paragraphs || [])
+      .map((p, idx) => `<p${idx === 0 ? ' class="bio-lead"' : ""}>${escapeHtml(p)}</p>`)
       .join("");
-
-    container.innerHTML = photoHtml + paragraphsHtml;
   }
 
   /* ------------------------------------------------------------------------
