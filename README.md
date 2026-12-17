@@ -19,7 +19,7 @@ Open `data/content.js` (directly on GitHub or locally), edit the relevant entry,
 1. Add your image to `assets/img/` (for example, `assets/img/profile.jpg`).
 2. In `data/content.js`, set `profile.photo` to `"assets/img/profile.jpg"`.
 
-It renders as a compact (`152×152px`) portrait wrapped by your **About** text.
+It renders as a compact (`132×132px`) portrait beside your name in the top hero section.
 
 ### Update your downloadable CV PDF
 Replace `assets/files/CV_marianaraniere_extended.pdf` (or update `profile.cvPdf` in `data/content.js`).
