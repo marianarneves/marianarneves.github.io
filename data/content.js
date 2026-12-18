@@ -225,32 +225,6 @@ window.SITE_CONTENT = {
       links: [
         { label: "IEEE ICHI Paper", url: "https://doi.org/10.1109/ICHI52183.2021.00018" }
       ]
-    },
-    {
-      category: "Methodology",
-      year: "2019 – 2021",
-      title: "Medical Idioms & Clinical AI Adoption Frameworks",
-      description:
-        "Systematic methodology for constructing structured, explainable Bayesian networks using reusable causal patterns ('medical idioms'), paired with a scoping analysis of barriers to frontline clinical adoption.",
-      tags: ["Probabilistic Models", "Expert Elicitation", "Explainable AI"],
-      links: [
-        { label: "JBI Paper", url: "https://doi.org/10.1016/j.jbi.2020.103495" },
-        { label: "AIIM Review", url: "https://doi.org/10.1016/j.artmed.2021.102108" }
-      ]
-    },
-    {
-      category: "Public Policy & Applied Statistics",
-      year: "2015 – 2025",
-      title: "Population Health Modelling & Policy Analytics",
-      description:
-        "Applied statistical and mathematical modelling for national public health policy at the UK Department of Health and Social Care (OHID), court demand modelling at the UK Ministry of Justice, and multidimensional socioeconomic indicators at Ipea.",
-      tags: ["R", "SQL", "SAS", "Statistical Modelling", "Policy Analytics"],
-      links: [
-        {
-          label: "Ipea Technical Note",
-          url: "https://repositorio.ipea.gov.br/items/781d92be-c98a-47f8-9e14-4f916e00353d"
-        }
-      ]
     }
   ],
 
