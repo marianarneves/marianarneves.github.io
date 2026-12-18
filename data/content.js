@@ -204,6 +204,34 @@ window.SITE_CONTENT = {
 
   projects: [
     {
+      featured: true,
+      category: "Explainable AI & Decision Science",
+      year: "2026",
+      title: "Explaining Machine Learning–Assisted Treatment Recommendations: Beyond Prediction",
+      description:
+        "A model decomposition framework for faithfully explaining ML-assisted decision-model recommendations by separating how patient characteristics drive predicted disease risk from how they shape treatment cost–consequence trade-offs—outperforming surrogate explanations in capturing underlying decision logic.",
+      abstractSections: [
+        {
+          label: "Objective",
+          text: "Surrogate models are commonly used to explain complex machine learning (ML) models, but their ability to faithfully explain recommendations is uncertain when ML predictions are incorporated into decision-analytic models to generate recommendations. We developed and evaluated a model decomposition framework for explaining ML-assisted decision model recommendations that accounts for the underlying decision-analytic structure and compared the resulting explanations with those obtained using surrogate models."
+        },
+        {
+          label: "Methods",
+          text: "We first characterised the explainability challenges unique to ML-assisted decision models. We then developed a decomposition-based explanation framework and illustrated it using an ML-assisted decision model developed to support treatment decisions. The framework separates recommendations into two complementary components: (1) the influence of patient characteristics on predicted disease probability and (2) their influence on the cost–consequence trade-offs of each treatment decision. We compared the proposed framework with surrogate-model explanations to assess their ability to faithfully represent the underlying recommendation logic."
+        },
+        {
+          label: "Results",
+          text: "The proposed model decomposition framework provided faithful explanations by disentangling predictive and decision-analytic contributions to treatment recommendations. In comparison, the surrogate models reproduced recommendations with high fidelity but did not accurately capture the mechanisms through which recommendations are generated. The factors identified as driving treatment recommendations by the model decomposition framework differed substantially from those identified by the surrogate models."
+        },
+        {
+          label: "Conclusion",
+          text: "Model decomposition provides more faithful explanations of ML-assisted decision model recommendations than surrogate models by explicitly accounting for the underlying decision-analytic structure. These findings highlight the importance of developing explainability methods tailored to decision-support systems and demonstrate that high-fidelity surrogate models may still fail to faithfully represent the decision logic underlying ML-assisted decision model recommendations."
+        }
+      ],
+      tags: ["Explainable AI", "Machine Learning", "Decision Science", "Model Decomposition"],
+      links: []
+    },
+    {
       category: "Open-Source Research Code",
       year: "2024 – 2026",
       title: "DR-TB Risk Prediction & Cost-Effectiveness Decision Modelling",

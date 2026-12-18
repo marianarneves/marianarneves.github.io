@@ -323,9 +323,13 @@
     if (!grid) return;
 
     grid.innerHTML = data.projects
-      .map(
-        (proj) => `
-        <article class="project-card">
+      .map((proj, index) => {
+        const absId = `proj-abstract-${index}`;
+        const hasAbstract = proj.abstractSections && proj.abstractSections.length > 0;
+        const hasLinks = proj.links && proj.links.length > 0;
+
+        return `
+        <article class="project-card${proj.featured ? " project-card-featured" : ""}">
           <div>
             <div class="project-meta">
               <span class="project-category">${escapeHtml(proj.category)}</span>
@@ -333,6 +337,18 @@
             </div>
             <h3 class="project-title">${escapeHtml(proj.title)}</h3>
             <p class="project-desc">${escapeHtml(proj.description)}</p>
+            ${
+              hasAbstract
+                ? `<div class="project-abstract" id="${absId}" hidden>
+                    ${proj.abstractSections
+                      .map(
+                        (sec) =>
+                          `<p><strong>${escapeHtml(sec.label)}:</strong> ${escapeHtml(sec.text)}</p>`
+                      )
+                      .join("")}
+                  </div>`
+                : ""
+            }
           </div>
           <div class="project-footer">
             <div class="tag-row">
@@ -341,9 +357,14 @@
                 .join("")}
             </div>
             ${
-              proj.links && proj.links.length
+              hasLinks || hasAbstract
                 ? `<div class="project-links">
-                    ${proj.links
+                    ${
+                      hasAbstract
+                        ? `<button type="button" class="pub-action-btn" data-toggle-proj-abstract="${absId}" aria-expanded="false" aria-controls="${absId}">Read full abstract</button>`
+                        : ""
+                    }
+                    ${(proj.links || [])
                       .map(
                         (link) =>
                           `<a href="${escapeHtml(
@@ -357,9 +378,22 @@
                 : ""
             }
           </div>
-        </article>`
-      )
+        </article>`;
+      })
       .join("");
+
+    grid.addEventListener("click", (event) => {
+      const btn = event.target.closest("[data-toggle-proj-abstract]");
+      if (!btn) return;
+      const targetId = btn.getAttribute("data-toggle-proj-abstract");
+      const panel = document.getElementById(targetId);
+      if (!panel) return;
+      const willOpen = panel.hidden;
+      panel.hidden = !willOpen;
+      btn.classList.toggle("is-open", willOpen);
+      btn.setAttribute("aria-expanded", willOpen ? "true" : "false");
+      btn.textContent = willOpen ? "Hide abstract" : "Read full abstract";
+    });
   }
 
   function renderTeaching() {
