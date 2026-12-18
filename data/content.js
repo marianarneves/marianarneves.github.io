@@ -233,12 +233,12 @@ window.SITE_CONTENT = {
       links: []
     },
     {
-      category: "Open-Source Research Code",
+      category: "Machine Learning & Decision Science",
       year: "2024 – 2026",
-      title: "DR-TB Risk Prediction & Cost-Effectiveness Decision Modelling",
+      title: "Integrating Risk Prediction Models into Cost-Effective Treatment Decisions",
       description:
-        "Python and R modelling pipeline integrating machine learning risk prediction models with extended decision trees and net monetary benefit (NMB) optimisation to guide personalised treatment regimens for drug-resistant tuberculosis in Moldova.",
-      tags: ["Python", "R", "Machine Learning", "Decision Trees", "Calibration"],
+        "Methodological framework combining machine learning risk prediction with decision-analytic modelling to inform personalised, cost-effective treatment recommendations while accounting for statistical and parameter uncertainty. Evaluated through cross-country validation and applied to regimen selection in drug-resistant tuberculosis.",
+      tags: ["Machine Learning", "Risk Prediction", "Decision Analysis", "Cost-Effectiveness"],
       relatedPublications: ["tb-validation-2026", "tb-nmb-2025"],
       links: [
         { label: "GitHub Repository", url: "https://github.com/marianarneves/DR-TB-Modelling" }
