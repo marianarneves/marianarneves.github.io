@@ -365,14 +365,17 @@
                         : ""
                     }
                     ${(proj.links || [])
-                      .map(
-                        (link) =>
-                          `<a href="${escapeHtml(
-                            link.url
-                          )}" target="_blank" rel="noopener noreferrer" class="text-link">${escapeHtml(
-                            link.label
-                          )} <span aria-hidden="true">&#8599;</span></a>`
-                      )
+                      .map((link) => {
+                        const isInternal = (link.url || "").startsWith("#");
+                        const topicAttr = link.topic
+                          ? ` data-pub-topic="${escapeHtml(link.topic)}"`
+                          : "";
+                        return `<a href="${escapeHtml(link.url)}"${
+                          isInternal ? "" : ' target="_blank" rel="noopener noreferrer"'
+                        }${topicAttr} class="text-link">${escapeHtml(
+                          link.label
+                        )} <span aria-hidden="true">${isInternal ? "&rarr;" : "&#8599;"}</span></a>`;
+                      })
                       .join("")}
                   </div>`
                 : ""
@@ -383,6 +386,24 @@
       .join("");
 
     grid.addEventListener("click", (event) => {
+      const topicLink = event.target.closest("[data-pub-topic]");
+      if (topicLink) {
+        const topic = topicLink.getAttribute("data-pub-topic");
+        const filterContainer = document.getElementById("pub-filters");
+        const searchInput = document.getElementById("pub-search");
+        if (searchInput) {
+          searchInput.value = "";
+          searchQuery = "";
+        }
+        if (topic && filterContainer) {
+          const targetBtn = Array.from(filterContainer.querySelectorAll(".filter-btn")).find(
+            (b) => b.getAttribute("data-topic") === topic
+          );
+          if (targetBtn) targetBtn.click();
+        }
+        return;
+      }
+
       const btn = event.target.closest("[data-toggle-proj-abstract]");
       if (!btn) return;
       const targetId = btn.getAttribute("data-toggle-proj-abstract");
