@@ -202,22 +202,6 @@ window.SITE_CONTENT = {
     }
   ],
 
-  theses: [
-    {
-      year: 2021,
-      degree: "PhD Thesis",
-      title:
-        "Decision Support for the Diagnosis and Management of Chronic Conditions using Bayesian Networks: Gestational Diabetes",
-      institution: "Queen Mary University of London (QMUL)"
-    },
-    {
-      year: 2015,
-      degree: "MSc Dissertation",
-      title: "Models for Temporal Series of Circular Data",
-      institution: "Instituto de Matemática, Universidade Federal do Rio de Janeiro (UFRJ)"
-    }
-  ],
-
   projects: [
     {
       category: "Open-Source Research Code",
