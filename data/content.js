@@ -44,6 +44,7 @@ window.SITE_CONTENT = {
 
   publications: [
     {
+      id: "tb-validation-2026",
       year: 2026,
       type: "Journal",
       title:
@@ -51,7 +52,6 @@ window.SITE_CONTENT = {
       authors:
         "Tianfang Shao, Mariana R. Neves, Molly Franke, Carole Mitnick, Jennifer Furin, Ted Cohen, Reza Yaesoubi",
       venue: "PLOS Medicine",
-      topics: ["Machine Learning", "Decision Modelling", "Tuberculosis"],
       paperUrl: "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1004965",
       codeUrl: "",
       citation:
@@ -60,6 +60,7 @@ window.SITE_CONTENT = {
         "Evaluates whether machine learning models using readily observable patient demographic and clinical characteristics can predict fluoroquinolone resistance across geographic settings in patients with RR/MDR-TB. Demonstrates substantial cross-country variation in performance and predictor patterns, underscoring the importance of external validation and locally adapted models."
     },
     {
+      id: "tb-nmb-2025",
       year: 2025,
       type: "Preprint",
       title:
@@ -67,7 +68,6 @@ window.SITE_CONTENT = {
       authors:
         "Mariana R. Neves, Molly Franke, Carole Mitnick, Nelly Ciobanu, Valeriu Crudu, Jennifer Furin, Ted Cohen, Reza Yaesoubi",
       venue: "medRxiv / PubMed Central (PMC12363708)",
-      topics: ["Decision Modelling", "Machine Learning", "Tuberculosis"],
       paperUrl: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12363708/",
       codeUrl: "https://github.com/marianarneves/DR-TB-Modelling",
       citation:
@@ -76,13 +76,13 @@ window.SITE_CONTENT = {
         "Develops probability-based and classification-based methods to integrate disease risk prediction models with decision models maximising population net monetary benefit (NMB). Applied to rifampicin-resistant tuberculosis regimen selection in Moldova, both approaches outperform standard of care and fixed-threshold rules while accounting for training-data and parameter uncertainty."
     },
     {
+      id: "pregnancy-bn-2025",
       year: 2025,
       type: "Journal",
       title: "A Bayesian Network model of pregnancy outcomes for England and Wales",
       authors:
         "Scott McLachlan, Bridget J. Daley, Samira Saidi, Evangelia Kyrimi, Kudakwashe Dube, Crina Grosan, Martin Neil, Louise Rose, Mariana R. Neves, Norman E. Fenton",
       venue: "Computers in Biology and Medicine, 189(1), 110026",
-      topics: ["Bayesian Networks", "Gestational Diabetes"],
       paperUrl:
         "https://www.researchgate.net/publication/389906560_A_Bayesian_Network_model_of_pregnancy_outcomes_for_England_and_Wales",
       codeUrl: "",
@@ -92,6 +92,7 @@ window.SITE_CONTENT = {
         "Presents a structured approach combining clinical expertise with national privacy-preserving population statistics (ONS, MBRRACE-UK, NCARDRS) to build a validated Bayesian network capable of reasoning across pregnancy risk factors, complications, and outcomes."
     },
     {
+      id: "gdm-mhealth-2022",
       year: 2022,
       type: "Journal",
       title:
@@ -99,7 +100,6 @@ window.SITE_CONTENT = {
       authors:
         "Bridget J. Daley, M. Ni'Man, Mariana R. Neves, M. S. Bobby Huda, William Marsh, Norman E. Fenton, Graham A. Hitman, Scott McLachlan",
       venue: "Diabetic Medicine, 39(1), e14735",
-      topics: ["Gestational Diabetes", "Decision Modelling"],
       paperUrl: "https://doi.org/10.1111/dme.14735",
       codeUrl: "",
       citation:
@@ -108,6 +108,7 @@ window.SITE_CONTENT = {
         "Reviews mHealth applications designed for gestational diabetes management that incorporate AI or clinical decision support, mapping maturity, clinical pathway coverage, and key barriers limiting routine clinical adoption."
     },
     {
+      id: "bn-scoping-2021",
       year: 2021,
       type: "Journal",
       title:
@@ -115,7 +116,6 @@ window.SITE_CONTENT = {
       authors:
         "Evangelia Kyrimi, Scott McLachlan, Kudakwashe Dube, Mariana R. Neves, Ali Fahmi, Norman Fenton",
       venue: "Artificial Intelligence in Medicine, 117, 102108",
-      topics: ["Bayesian Networks"],
       paperUrl: "https://doi.org/10.1016/j.artmed.2021.102108",
       codeUrl: "",
       citation:
@@ -124,13 +124,13 @@ window.SITE_CONTENT = {
         "Synthesises 123 healthcare Bayesian network publications through a unified analytical framework, highlighting methodological gaps, presentation inconsistencies, and the divide between predictive accuracy and clinical utility."
     },
     {
+      id: "bn-adoption-2021",
       year: 2021,
       type: "Journal",
       title: "Bayesian networks in healthcare: What is preventing their adoption?",
       authors:
         "Evangelia Kyrimi, Kudakwashe Dube, Norman Fenton, Ali Fahmi, Mariana R. Neves, William Marsh, Scott McLachlan",
       venue: "Artificial Intelligence in Medicine, 116, 102079",
-      topics: ["Bayesian Networks", "Decision Modelling"],
       paperUrl: "https://doi.org/10.1016/j.artmed.2021.102079",
       codeUrl: "",
       citation:
@@ -139,6 +139,7 @@ window.SITE_CONTENT = {
         "Identifies core barriers and facilitating factors influencing real-world adoption of Bayesian network clinical decision-support systems, proposing a structured framework for translating probabilistic models into frontline clinical practice."
     },
     {
+      id: "gdm-dbn-2021",
       year: 2021,
       type: "Conference",
       title:
@@ -146,7 +147,6 @@ window.SITE_CONTENT = {
       authors:
         "Mariana R. Neves, Bridget J. Daley, Graham A. Hitman, M. S. Bobby Huda, Scott McLachlan, Sarah Finer, William Marsh",
       venue: "IEEE 9th International Conference on Healthcare Informatics (ICHI)",
-      topics: ["Bayesian Networks", "Gestational Diabetes"],
       paperUrl: "https://doi.org/10.1109/ICHI52183.2021.00018",
       codeUrl: "",
       citation:
@@ -155,13 +155,13 @@ window.SITE_CONTENT = {
         "Introduces a causal dynamic Bayesian network designed to model longitudinal blood glucose control and treatment adjustments during gestational diabetes care, supporting transparent clinical decision-making over time."
     },
     {
+      id: "medical-idioms-2020",
       year: 2020,
       type: "Journal",
       title: "Medical idioms for clinical Bayesian network development",
       authors:
         "Evangelia Kyrimi, Mariana R. Neves, Scott McLachlan, Martin Neil, William Marsh, Norman Fenton",
       venue: "Journal of Biomedical Informatics, 108, 103495",
-      topics: ["Bayesian Networks"],
       paperUrl: "https://doi.org/10.1016/j.jbi.2020.103495",
       codeUrl: "",
       citation:
@@ -170,13 +170,13 @@ window.SITE_CONTENT = {
         "Proposes reusable causal reasoning patterns ('medical idioms') extending idiom-based Bayesian network construction to clinical domains, including interventional and counterfactual reasoning."
     },
     {
+      id: "cdss-impact-2019",
       year: 2019,
       type: "Conference",
       title: "Modelling the impact of AI for clinical decision support",
       authors: "Mariana R. Neves, D. W. R. Marsh",
       venue:
         "Conference on Artificial Intelligence in Medicine in Europe (AIME), Lecture Notes in Computer Science, pp. 292–297",
-      topics: ["Decision Modelling", "Bayesian Networks"],
       paperUrl: "https://doi.org/10.1007/978-3-030-21642-9_37",
       codeUrl: "",
       citation:
@@ -185,6 +185,7 @@ window.SITE_CONTENT = {
         "Argues for modelling the clinical impact of proposed AI decision-support systems during early development—beyond discrimination metrics such as AUC—to better align model design with clinical pathways and justify formal impact studies."
     },
     {
+      id: "ipea-2016",
       year: 2016,
       type: "Report",
       title:
@@ -192,7 +193,6 @@ window.SITE_CONTENT = {
       authors:
         "Daniel R. C. Cerqueira, Mariana Raniere, Erivelton P. Guedes, Joana S. M. Costa, Filipe Batista, Patricia Nicolato",
       venue: "Instituto de Pesquisa Econômica Aplicada (Ipea), Nota Técnica",
-      topics: ["Public Policy"],
       paperUrl: "https://repositorio.ipea.gov.br/items/781d92be-c98a-47f8-9e14-4f916e00353d",
       codeUrl: "",
       citation:
@@ -229,6 +229,7 @@ window.SITE_CONTENT = {
         }
       ],
       tags: ["Explainable AI", "Machine Learning", "Decision Science", "Model Decomposition"],
+      relatedPublications: [],
       links: []
     },
     {
@@ -238,9 +239,9 @@ window.SITE_CONTENT = {
       description:
         "Python and R modelling pipeline integrating machine learning risk prediction models with extended decision trees and net monetary benefit (NMB) optimisation to guide personalised treatment regimens for drug-resistant tuberculosis in Moldova.",
       tags: ["Python", "R", "Machine Learning", "Decision Trees", "Calibration"],
+      relatedPublications: ["tb-validation-2026", "tb-nmb-2025"],
       links: [
-        { label: "GitHub Repository", url: "https://github.com/marianarneves/DR-TB-Modelling" },
-        { label: "Related Publications", url: "#publications" }
+        { label: "GitHub Repository", url: "https://github.com/marianarneves/DR-TB-Modelling" }
       ]
     },
     {
@@ -250,9 +251,8 @@ window.SITE_CONTENT = {
       description:
         "Probabilistic graphical models developed with clinicians as part of the PAMBAYESIAN research programme to model longitudinal blood glucose control, treatment decisions, and maternal outcomes in gestational diabetes care.",
       tags: ["Bayesian Networks", "Causal Inference", "Probabilistic Modelling"],
-      links: [
-        { label: "Related Publications", url: "#publications" }
-      ]
+      relatedPublications: ["gdm-mhealth-2022", "gdm-dbn-2021"],
+      links: []
     }
   ],
 

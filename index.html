@@ -283,6 +283,42 @@
       </div>
     </footer>
 
+    <!-- Related Publications Modal -->
+    <div class="pub-modal-backdrop" id="pub-modal" hidden>
+      <div
+        class="pub-modal-dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="pub-modal-title"
+      >
+        <div class="pub-modal-header">
+          <div>
+            <span class="pub-modal-kicker">Related Publications</span>
+            <h3 class="pub-modal-title" id="pub-modal-title"></h3>
+          </div>
+          <button
+            type="button"
+            class="pub-modal-close"
+            id="pub-modal-close"
+            aria-label="Close related publications"
+          >
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+        <div class="pub-modal-body">
+          <ol class="pub-list" id="pub-modal-list"></ol>
+        </div>
+        <div class="pub-modal-footer">
+          <a href="#publications" class="text-link" id="pub-modal-all-link">
+            View all publications <span aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
     <script src="data/content.js"></script>

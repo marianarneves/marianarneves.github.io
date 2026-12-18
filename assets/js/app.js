@@ -128,8 +128,63 @@
   }
 
   /* ------------------------------------------------------------------------
-     3. Publications (List, Abstract Drawer, Copy Citation)
+     3. Publications (List, Abstract Drawer, Copy Citation, Project Modal)
      ------------------------------------------------------------------------ */
+  function renderPublicationItem(pub, absId) {
+    const titleHtml = pub.paperUrl
+      ? `<a href="${escapeHtml(pub.paperUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(
+          pub.title
+        )}</a>`
+      : escapeHtml(pub.title);
+
+    return `
+      <li class="pub-item">
+        <div class="pub-year-col">
+          <span class="pub-year">${escapeHtml(pub.year)}</span>
+          <span class="pub-type">${escapeHtml(pub.type)}</span>
+        </div>
+        <div>
+          <h3 class="pub-title">${titleHtml}</h3>
+          <p class="pub-authors">${highlightAuthor(pub.authors)}</p>
+          <p class="pub-venue">${escapeHtml(pub.venue)}</p>
+          <div class="pub-actions">
+            ${
+              pub.paperUrl
+                ? `<a class="pub-action-link" href="${escapeHtml(
+                    pub.paperUrl
+                  )}" target="_blank" rel="noopener noreferrer">Paper &#8599;</a>`
+                : ""
+            }
+            ${
+              pub.codeUrl
+                ? `<a class="pub-action-link" href="${escapeHtml(
+                    pub.codeUrl
+                  )}" target="_blank" rel="noopener noreferrer">Code &#8599;</a>`
+                : ""
+            }
+            ${
+              pub.abstract
+                ? `<button type="button" class="pub-action-btn" data-toggle-abstract="${absId}" aria-expanded="false" aria-controls="${absId}">Abstract</button>`
+                : ""
+            }
+            ${
+              pub.citation
+                ? `<button type="button" class="pub-action-btn" data-copy-citation="${escapeHtml(
+                    pub.citation
+                  )}">Cite</button>`
+                : ""
+            }
+          </div>
+          ${
+            pub.abstract
+              ? `<div class="pub-abstract" id="${absId}" hidden>${escapeHtml(pub.abstract)}</div>`
+              : ""
+          }
+        </div>
+      </li>
+    `;
+  }
+
   function initPublications() {
     renderPublicationsList();
   }
@@ -139,66 +194,11 @@
     if (!listEl) return;
 
     listEl.innerHTML = data.publications
-      .map((pub, index) => {
-        const absId = `pub-abstract-${index}`;
-        const titleHtml = pub.paperUrl
-          ? `<a href="${escapeHtml(pub.paperUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(
-              pub.title
-            )}</a>`
-          : escapeHtml(pub.title);
-
-        return `
-          <li class="pub-item">
-            <div class="pub-year-col">
-              <span class="pub-year">${escapeHtml(pub.year)}</span>
-              <span class="pub-type">${escapeHtml(pub.type)}</span>
-            </div>
-            <div>
-              <h3 class="pub-title">${titleHtml}</h3>
-              <p class="pub-authors">${highlightAuthor(pub.authors)}</p>
-              <p class="pub-venue">${escapeHtml(pub.venue)}</p>
-              <div class="pub-actions">
-                ${
-                  pub.paperUrl
-                    ? `<a class="pub-action-link" href="${escapeHtml(
-                        pub.paperUrl
-                      )}" target="_blank" rel="noopener noreferrer">Paper &#8599;</a>`
-                    : ""
-                }
-                ${
-                  pub.codeUrl
-                    ? `<a class="pub-action-link" href="${escapeHtml(
-                        pub.codeUrl
-                      )}" target="_blank" rel="noopener noreferrer">Code &#8599;</a>`
-                    : ""
-                }
-                ${
-                  pub.abstract
-                    ? `<button type="button" class="pub-action-btn" data-toggle-abstract="${absId}" aria-expanded="false" aria-controls="${absId}">Abstract</button>`
-                    : ""
-                }
-                ${
-                  pub.citation
-                    ? `<button type="button" class="pub-action-btn" data-copy-citation="${escapeHtml(
-                        pub.citation
-                      )}">Cite</button>`
-                    : ""
-                }
-              </div>
-              ${
-                pub.abstract
-                  ? `<div class="pub-abstract" id="${absId}" hidden>${escapeHtml(pub.abstract)}</div>`
-                  : ""
-              }
-            </div>
-          </li>
-        `;
-      })
+      .map((pub, index) => renderPublicationItem(pub, `pub-abstract-${index}`))
       .join("");
   }
 
-  function bindPublicationActions() {
-    const listEl = document.getElementById("pub-list");
+  function bindPublicationList(listEl) {
     if (!listEl) return;
 
     listEl.addEventListener("click", (event) => {
@@ -230,6 +230,81 @@
     });
   }
 
+  function bindPublicationActions() {
+    bindPublicationList(document.getElementById("pub-list"));
+    bindPublicationList(document.getElementById("pub-modal-list"));
+  }
+
+  let modalTriggerEl = null;
+
+  function openPublicationsModal(proj, triggerBtn) {
+    const modal = document.getElementById("pub-modal");
+    const titleEl = document.getElementById("pub-modal-title");
+    const listEl = document.getElementById("pub-modal-list");
+    const closeBtn = document.getElementById("pub-modal-close");
+    if (!modal || !titleEl || !listEl) return;
+
+    const pubById = new Map(data.publications.map((pub) => [pub.id, pub]));
+    const relatedPubs = (proj.relatedPublications || [])
+      .map((id) => pubById.get(id))
+      .filter(Boolean);
+
+    if (!relatedPubs.length) return;
+
+    titleEl.textContent = proj.title;
+    listEl.innerHTML = relatedPubs
+      .map((pub, idx) => renderPublicationItem(pub, `modal-pub-abstract-${idx}`))
+      .join("");
+
+    const bodyEl = modal.querySelector(".pub-modal-body");
+    if (bodyEl) bodyEl.scrollTop = 0;
+
+    modalTriggerEl = triggerBtn || document.activeElement;
+    modal.hidden = false;
+    document.body.classList.add("modal-open");
+    if (closeBtn) closeBtn.focus();
+  }
+
+  function closePublicationsModal(restoreFocus = true) {
+    const modal = document.getElementById("pub-modal");
+    if (!modal || modal.hidden) return;
+
+    modal.hidden = true;
+    document.body.classList.remove("modal-open");
+
+    if (restoreFocus && modalTriggerEl && typeof modalTriggerEl.focus === "function") {
+      modalTriggerEl.focus();
+    }
+    modalTriggerEl = null;
+  }
+
+  function initPublicationsModal() {
+    const modal = document.getElementById("pub-modal");
+    const closeBtn = document.getElementById("pub-modal-close");
+    const allLink = document.getElementById("pub-modal-all-link");
+    if (!modal) return;
+
+    if (closeBtn) {
+      closeBtn.addEventListener("click", () => closePublicationsModal(true));
+    }
+
+    modal.addEventListener("click", (event) => {
+      if (event.target === modal) {
+        closePublicationsModal(true);
+      }
+    });
+
+    if (allLink) {
+      allLink.addEventListener("click", () => closePublicationsModal(false));
+    }
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && !modal.hidden) {
+        closePublicationsModal(true);
+      }
+    });
+  }
+
   function fallbackCopy(text) {
     const area = document.createElement("textarea");
     area.value = text;
@@ -253,11 +328,15 @@
     const grid = document.getElementById("projects-grid");
     if (!grid) return;
 
+    const validPubIds = new Set(data.publications.map((pub) => pub.id));
+
     grid.innerHTML = data.projects
       .map((proj, index) => {
         const absId = `proj-abstract-${index}`;
         const hasAbstract = proj.abstractSections && proj.abstractSections.length > 0;
         const hasLinks = proj.links && proj.links.length > 0;
+        const relatedIds = (proj.relatedPublications || []).filter((id) => validPubIds.has(id));
+        const hasRelated = relatedIds.length > 0;
 
         return `
         <article class="project-card${proj.featured ? " project-card-featured" : ""}">
@@ -288,11 +367,16 @@
                 .join("")}
             </div>
             ${
-              hasLinks || hasAbstract
+              hasLinks || hasAbstract || hasRelated
                 ? `<div class="project-links">
                     ${
                       hasAbstract
                         ? `<button type="button" class="pub-action-btn" data-toggle-proj-abstract="${absId}" aria-expanded="false" aria-controls="${absId}">Read full abstract</button>`
+                        : ""
+                    }
+                    ${
+                      hasRelated
+                        ? `<button type="button" class="pub-action-btn" data-open-related-pubs="${index}" aria-haspopup="dialog">Related Publications (${relatedIds.length})</button>`
                         : ""
                     }
                     ${(proj.links || [])
@@ -314,6 +398,14 @@
       .join("");
 
     grid.addEventListener("click", (event) => {
+      const relatedBtn = event.target.closest("[data-open-related-pubs]");
+      if (relatedBtn) {
+        const projIndex = Number(relatedBtn.getAttribute("data-open-related-pubs"));
+        const proj = data.projects[projIndex];
+        if (proj) openPublicationsModal(proj, relatedBtn);
+        return;
+      }
+
       const btn = event.target.closest("[data-toggle-proj-abstract]");
       if (!btn) return;
       const targetId = btn.getAttribute("data-toggle-proj-abstract");
@@ -489,6 +581,7 @@
   renderAbout();
   initPublications();
   bindPublicationActions();
+  initPublicationsModal();
   renderProjects();
   renderTeaching();
   renderCV();
