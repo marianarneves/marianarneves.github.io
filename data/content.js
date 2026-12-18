@@ -300,7 +300,7 @@ window.SITE_CONTENT = {
           "Joining the Computational Oncology Group to develop statistical, machine learning, and computational methods for clinical decision-making in oncology."
       },
       {
-        period: "Nov 2025 – Nov 2026",
+        period: "Nov 2025 – Oct 2026",
         role: "Postdoctoral Associate",
         organization: "University of California, San Francisco (UCSF)",
         location: "San Francisco, USA",
