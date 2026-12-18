@@ -926,7 +926,7 @@ input:focus-visible {
   font-size: 0.93rem;
   line-height: 1.68;
   color: var(--ink-secondary);
-  margin: 0 0 14px;
+  margin: 0;
 }
 
 /* ==========================================================================

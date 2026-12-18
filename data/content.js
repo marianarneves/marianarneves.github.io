@@ -261,8 +261,7 @@ window.SITE_CONTENT = {
       location: "London, UK",
       period: "Feb 2021 – Jul 2023",
       description:
-        "Served as an academic adviser for Level 7 apprentices on the Master's Digital and Technology Solutions Specialist programme, supporting academic and professional development.",
-      topics: ["Academic Advising", "Level 7 Master's Apprenticeships", "Data & Digital Solutions"]
+        "Served as an academic adviser for Level 7 apprentices on the Master's Digital and Technology Solutions Specialist programme, supporting academic and professional development."
     },
     {
       role: "Teaching Assistant",
@@ -270,22 +269,23 @@ window.SITE_CONTENT = {
       location: "London, UK",
       period: "Jan 2018 – Jun 2022",
       description:
-        "Supported postgraduate and undergraduate teaching across Risk and Decision-Making for Data Science and AI, Statistics for AI and Data Science, Bayesian Decision and Risk Analysis, Applied Statistics, and Probability and Matrices.",
-      topics: [
-        "Risk & Decision-Making for AI",
-        "Bayesian Decision & Risk Analysis",
-        "Applied Statistics",
-        "Probability & Matrices"
-      ]
+        "Supported postgraduate and undergraduate teaching across Risk and Decision-Making for Data Science and AI, Statistics for AI and Data Science, Bayesian Decision and Risk Analysis, Applied Statistics, and Probability and Matrices."
     },
     {
-      role: "Lecturer & Teaching Assistant",
+      role: "Lecturer",
       institution: "Federal University of Rio de Janeiro (UFRJ)",
       location: "Rio de Janeiro, Brazil",
-      period: "Mar 2013 – Jan 2017",
+      period: "Mar 2015 – Jan 2017",
       description:
-        "Delivered undergraduate statistics courses for BSc students across Psychology, Business, and Accounting, and supported undergraduate modules in Statistical Inference and Regression Analysis.",
-      topics: ["Undergraduate Statistics", "Statistical Inference", "Regression Analysis"]
+        "Delivered undergraduate statistics courses for BSc students across Psychology, Business, and Accounting."
+    },
+    {
+      role: "Teaching Assistant",
+      institution: "Federal University of Rio de Janeiro (UFRJ)",
+      location: "Rio de Janeiro, Brazil",
+      period: "Mar 2013 – Dec 2013",
+      description:
+        "Supported undergraduate teaching in Statistical Inference and Regression Analysis."
     }
   ],
 

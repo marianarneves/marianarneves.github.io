@@ -378,11 +378,6 @@
           item.location
         )}</p>
           <p class="teaching-desc">${escapeHtml(item.description)}</p>
-          <div class="tag-row">
-            ${(item.topics || [])
-              .map((topic) => `<span class="method-tag">${escapeHtml(topic)}</span>`)
-              .join("")}
-          </div>
         </article>`
       )
       .join("");
