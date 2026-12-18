@@ -44,6 +44,7 @@ window.SITE_CONTENT = {
 
   publications: [
     {
+      id: "tb-validation-2026",
       year: 2026,
       type: "Journal",
       title:
@@ -51,7 +52,6 @@ window.SITE_CONTENT = {
       authors:
         "Tianfang Shao, Mariana R. Neves, Molly Franke, Carole Mitnick, Jennifer Furin, Ted Cohen, Reza Yaesoubi",
       venue: "PLOS Medicine",
-      topics: ["Machine Learning", "Decision Modelling", "Tuberculosis"],
       paperUrl: "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1004965",
       codeUrl: "",
       citation:
@@ -60,6 +60,7 @@ window.SITE_CONTENT = {
         "Evaluates whether machine learning models using readily observable patient demographic and clinical characteristics can predict fluoroquinolone resistance across geographic settings in patients with RR/MDR-TB. Demonstrates substantial cross-country variation in performance and predictor patterns, underscoring the importance of external validation and locally adapted models."
     },
     {
+      id: "tb-nmb-2025",
       year: 2025,
       type: "Preprint",
       title:
@@ -67,7 +68,6 @@ window.SITE_CONTENT = {
       authors:
         "Mariana R. Neves, Molly Franke, Carole Mitnick, Nelly Ciobanu, Valeriu Crudu, Jennifer Furin, Ted Cohen, Reza Yaesoubi",
       venue: "medRxiv / PubMed Central (PMC12363708)",
-      topics: ["Decision Modelling", "Machine Learning", "Tuberculosis"],
       paperUrl: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12363708/",
       codeUrl: "https://github.com/marianarneves/DR-TB-Modelling",
       citation:
@@ -76,13 +76,13 @@ window.SITE_CONTENT = {
         "Develops probability-based and classification-based methods to integrate disease risk prediction models with decision models maximising population net monetary benefit (NMB). Applied to rifampicin-resistant tuberculosis regimen selection in Moldova, both approaches outperform standard of care and fixed-threshold rules while accounting for training-data and parameter uncertainty."
     },
     {
+      id: "pregnancy-bn-2025",
       year: 2025,
       type: "Journal",
       title: "A Bayesian Network model of pregnancy outcomes for England and Wales",
       authors:
         "Scott McLachlan, Bridget J. Daley, Samira Saidi, Evangelia Kyrimi, Kudakwashe Dube, Crina Grosan, Martin Neil, Louise Rose, Mariana R. Neves, Norman E. Fenton",
       venue: "Computers in Biology and Medicine, 189(1), 110026",
-      topics: ["Bayesian Networks", "Gestational Diabetes"],
       paperUrl:
         "https://www.researchgate.net/publication/389906560_A_Bayesian_Network_model_of_pregnancy_outcomes_for_England_and_Wales",
       codeUrl: "",
@@ -92,6 +92,7 @@ window.SITE_CONTENT = {
         "Presents a structured approach combining clinical expertise with national privacy-preserving population statistics (ONS, MBRRACE-UK, NCARDRS) to build a validated Bayesian network capable of reasoning across pregnancy risk factors, complications, and outcomes."
     },
     {
+      id: "gdm-mhealth-2022",
       year: 2022,
       type: "Journal",
       title:
@@ -99,7 +100,6 @@ window.SITE_CONTENT = {
       authors:
         "Bridget J. Daley, M. Ni'Man, Mariana R. Neves, M. S. Bobby Huda, William Marsh, Norman E. Fenton, Graham A. Hitman, Scott McLachlan",
       venue: "Diabetic Medicine, 39(1), e14735",
-      topics: ["Gestational Diabetes", "Decision Modelling"],
       paperUrl: "https://doi.org/10.1111/dme.14735",
       codeUrl: "",
       citation:
@@ -108,6 +108,7 @@ window.SITE_CONTENT = {
         "Reviews mHealth applications designed for gestational diabetes management that incorporate AI or clinical decision support, mapping maturity, clinical pathway coverage, and key barriers limiting routine clinical adoption."
     },
     {
+      id: "bn-scoping-2021",
       year: 2021,
       type: "Journal",
       title:
@@ -115,7 +116,6 @@ window.SITE_CONTENT = {
       authors:
         "Evangelia Kyrimi, Scott McLachlan, Kudakwashe Dube, Mariana R. Neves, Ali Fahmi, Norman Fenton",
       venue: "Artificial Intelligence in Medicine, 117, 102108",
-      topics: ["Bayesian Networks"],
       paperUrl: "https://doi.org/10.1016/j.artmed.2021.102108",
       codeUrl: "",
       citation:
@@ -124,13 +124,13 @@ window.SITE_CONTENT = {
         "Synthesises 123 healthcare Bayesian network publications through a unified analytical framework, highlighting methodological gaps, presentation inconsistencies, and the divide between predictive accuracy and clinical utility."
     },
     {
+      id: "bn-adoption-2021",
       year: 2021,
       type: "Journal",
       title: "Bayesian networks in healthcare: What is preventing their adoption?",
       authors:
         "Evangelia Kyrimi, Kudakwashe Dube, Norman Fenton, Ali Fahmi, Mariana R. Neves, William Marsh, Scott McLachlan",
       venue: "Artificial Intelligence in Medicine, 116, 102079",
-      topics: ["Bayesian Networks", "Decision Modelling"],
       paperUrl: "https://doi.org/10.1016/j.artmed.2021.102079",
       codeUrl: "",
       citation:
@@ -139,6 +139,7 @@ window.SITE_CONTENT = {
         "Identifies core barriers and facilitating factors influencing real-world adoption of Bayesian network clinical decision-support systems, proposing a structured framework for translating probabilistic models into frontline clinical practice."
     },
     {
+      id: "gdm-dbn-2021",
       year: 2021,
       type: "Conference",
       title:
@@ -146,7 +147,6 @@ window.SITE_CONTENT = {
       authors:
         "Mariana R. Neves, Bridget J. Daley, Graham A. Hitman, M. S. Bobby Huda, Scott McLachlan, Sarah Finer, William Marsh",
       venue: "IEEE 9th International Conference on Healthcare Informatics (ICHI)",
-      topics: ["Bayesian Networks", "Gestational Diabetes"],
       paperUrl: "https://doi.org/10.1109/ICHI52183.2021.00018",
       codeUrl: "",
       citation:
@@ -155,13 +155,13 @@ window.SITE_CONTENT = {
         "Introduces a causal dynamic Bayesian network designed to model longitudinal blood glucose control and treatment adjustments during gestational diabetes care, supporting transparent clinical decision-making over time."
     },
     {
+      id: "medical-idioms-2020",
       year: 2020,
       type: "Journal",
       title: "Medical idioms for clinical Bayesian network development",
       authors:
         "Evangelia Kyrimi, Mariana R. Neves, Scott McLachlan, Martin Neil, William Marsh, Norman Fenton",
       venue: "Journal of Biomedical Informatics, 108, 103495",
-      topics: ["Bayesian Networks"],
       paperUrl: "https://doi.org/10.1016/j.jbi.2020.103495",
       codeUrl: "",
       citation:
@@ -170,13 +170,13 @@ window.SITE_CONTENT = {
         "Proposes reusable causal reasoning patterns ('medical idioms') extending idiom-based Bayesian network construction to clinical domains, including interventional and counterfactual reasoning."
     },
     {
+      id: "cdss-impact-2019",
       year: 2019,
       type: "Conference",
       title: "Modelling the impact of AI for clinical decision support",
       authors: "Mariana R. Neves, D. W. R. Marsh",
       venue:
         "Conference on Artificial Intelligence in Medicine in Europe (AIME), Lecture Notes in Computer Science, pp. 292–297",
-      topics: ["Decision Modelling", "Bayesian Networks"],
       paperUrl: "https://doi.org/10.1007/978-3-030-21642-9_37",
       codeUrl: "",
       citation:
@@ -185,6 +185,7 @@ window.SITE_CONTENT = {
         "Argues for modelling the clinical impact of proposed AI decision-support systems during early development—beyond discrimination metrics such as AUC—to better align model design with clinical pathways and justify formal impact studies."
     },
     {
+      id: "ipea-2016",
       year: 2016,
       type: "Report",
       title:
@@ -192,7 +193,6 @@ window.SITE_CONTENT = {
       authors:
         "Daniel R. C. Cerqueira, Mariana Raniere, Erivelton P. Guedes, Joana S. M. Costa, Filipe Batista, Patricia Nicolato",
       venue: "Instituto de Pesquisa Econômica Aplicada (Ipea), Nota Técnica",
-      topics: ["Public Policy"],
       paperUrl: "https://repositorio.ipea.gov.br/items/781d92be-c98a-47f8-9e14-4f916e00353d",
       codeUrl: "",
       citation:
@@ -204,15 +204,44 @@ window.SITE_CONTENT = {
 
   projects: [
     {
-      category: "Open-Source Research Code",
-      year: "2024 – 2026",
-      title: "DR-TB Risk Prediction & Cost-Effectiveness Decision Modelling",
+      featured: true,
+      category: "Explainable AI & Decision Science",
+      year: "2026",
+      title: "Explaining Machine Learning–Assisted Treatment Recommendations: Beyond Prediction",
       description:
-        "Python and R modelling pipeline integrating machine learning risk prediction models with extended decision trees and net monetary benefit (NMB) optimisation to guide personalised treatment regimens for drug-resistant tuberculosis in Moldova.",
-      tags: ["Python", "R", "Machine Learning", "Decision Trees", "Calibration"],
+        "A model decomposition framework for faithfully explaining ML-assisted decision-model recommendations by separating how patient characteristics drive predicted disease risk from how they shape treatment cost–consequence trade-offs—outperforming surrogate explanations in capturing underlying decision logic.",
+      abstractSections: [
+        {
+          label: "Objective",
+          text: "Surrogate models are commonly used to explain complex machine learning (ML) models, but their ability to faithfully explain recommendations is uncertain when ML predictions are incorporated into decision-analytic models to generate recommendations. We developed and evaluated a model decomposition framework for explaining ML-assisted decision model recommendations that accounts for the underlying decision-analytic structure and compared the resulting explanations with those obtained using surrogate models."
+        },
+        {
+          label: "Methods",
+          text: "We first characterised the explainability challenges unique to ML-assisted decision models. We then developed a decomposition-based explanation framework and illustrated it using an ML-assisted decision model developed to support treatment decisions. The framework separates recommendations into two complementary components: (1) the influence of patient characteristics on predicted disease probability and (2) their influence on the cost–consequence trade-offs of each treatment decision. We compared the proposed framework with surrogate-model explanations to assess their ability to faithfully represent the underlying recommendation logic."
+        },
+        {
+          label: "Results",
+          text: "The proposed model decomposition framework provided faithful explanations by disentangling predictive and decision-analytic contributions to treatment recommendations. In comparison, the surrogate models reproduced recommendations with high fidelity but did not accurately capture the mechanisms through which recommendations are generated. The factors identified as driving treatment recommendations by the model decomposition framework differed substantially from those identified by the surrogate models."
+        },
+        {
+          label: "Conclusion",
+          text: "Model decomposition provides more faithful explanations of ML-assisted decision model recommendations than surrogate models by explicitly accounting for the underlying decision-analytic structure. These findings highlight the importance of developing explainability methods tailored to decision-support systems and demonstrate that high-fidelity surrogate models may still fail to faithfully represent the decision logic underlying ML-assisted decision model recommendations."
+        }
+      ],
+      tags: ["Explainable AI", "Machine Learning", "Decision Science", "Model Decomposition"],
+      relatedPublications: [],
+      links: []
+    },
+    {
+      category: "Machine Learning & Decision Science",
+      year: "2024 – 2026",
+      title: "Integrating Risk Prediction Models into Cost-Effective Treatment Decisions",
+      description:
+        "Methodological framework combining machine learning risk prediction with decision-analytic modelling to inform personalised, cost-effective treatment recommendations while accounting for statistical and parameter uncertainty. Evaluated through cross-country validation and applied to regimen selection in drug-resistant tuberculosis.",
+      tags: ["Machine Learning", "Risk Prediction", "Decision Analysis", "Cost-Effectiveness"],
+      relatedPublications: ["tb-validation-2026", "tb-nmb-2025"],
       links: [
-        { label: "GitHub Repository", url: "https://github.com/marianarneves/DR-TB-Modelling" },
-        { label: "Preprint (PMC)", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12363708/" }
+        { label: "GitHub Repository", url: "https://github.com/marianarneves/DR-TB-Modelling" }
       ]
     },
     {
@@ -222,35 +251,8 @@ window.SITE_CONTENT = {
       description:
         "Probabilistic graphical models developed with clinicians as part of the PAMBAYESIAN research programme to model longitudinal blood glucose control, treatment decisions, and maternal outcomes in gestational diabetes care.",
       tags: ["Bayesian Networks", "Causal Inference", "Probabilistic Modelling"],
-      links: [
-        { label: "IEEE ICHI Paper", url: "https://doi.org/10.1109/ICHI52183.2021.00018" }
-      ]
-    },
-    {
-      category: "Methodology",
-      year: "2019 – 2021",
-      title: "Medical Idioms & Clinical AI Adoption Frameworks",
-      description:
-        "Systematic methodology for constructing structured, explainable Bayesian networks using reusable causal patterns ('medical idioms'), paired with a scoping analysis of barriers to frontline clinical adoption.",
-      tags: ["Probabilistic Models", "Expert Elicitation", "Explainable AI"],
-      links: [
-        { label: "JBI Paper", url: "https://doi.org/10.1016/j.jbi.2020.103495" },
-        { label: "AIIM Review", url: "https://doi.org/10.1016/j.artmed.2021.102108" }
-      ]
-    },
-    {
-      category: "Public Policy & Applied Statistics",
-      year: "2015 – 2025",
-      title: "Population Health Modelling & Policy Analytics",
-      description:
-        "Applied statistical and mathematical modelling for national public health policy at the UK Department of Health and Social Care (OHID), court demand modelling at the UK Ministry of Justice, and multidimensional socioeconomic indicators at Ipea.",
-      tags: ["R", "SQL", "SAS", "Statistical Modelling", "Policy Analytics"],
-      links: [
-        {
-          label: "Ipea Technical Note",
-          url: "https://repositorio.ipea.gov.br/items/781d92be-c98a-47f8-9e14-4f916e00353d"
-        }
-      ]
+      relatedPublications: ["gdm-mhealth-2022", "gdm-dbn-2021"],
+      links: []
     }
   ],
 
@@ -261,8 +263,7 @@ window.SITE_CONTENT = {
       location: "London, UK",
       period: "Feb 2021 – Jul 2023",
       description:
-        "Served as an academic adviser for Level 7 apprentices on the Master's Digital and Technology Solutions Specialist programme, supporting academic and professional development.",
-      topics: ["Academic Advising", "Level 7 Master's Apprenticeships", "Data & Digital Solutions"]
+        "Served as an academic adviser for Level 7 apprentices on the Master's Digital and Technology Solutions Specialist programme, supporting academic and professional development."
     },
     {
       role: "Teaching Assistant",
@@ -270,22 +271,23 @@ window.SITE_CONTENT = {
       location: "London, UK",
       period: "Jan 2018 – Jun 2022",
       description:
-        "Supported postgraduate and undergraduate teaching across Risk and Decision-Making for Data Science and AI, Statistics for AI and Data Science, Bayesian Decision and Risk Analysis, Applied Statistics, and Probability and Matrices.",
-      topics: [
-        "Risk & Decision-Making for AI",
-        "Bayesian Decision & Risk Analysis",
-        "Applied Statistics",
-        "Probability & Matrices"
-      ]
+        "Supported postgraduate and undergraduate teaching across Risk and Decision-Making for Data Science and AI, Statistics for AI and Data Science, Bayesian Decision and Risk Analysis, Applied Statistics, and Probability and Matrices."
     },
     {
-      role: "Lecturer & Teaching Assistant",
+      role: "Lecturer",
       institution: "Federal University of Rio de Janeiro (UFRJ)",
       location: "Rio de Janeiro, Brazil",
-      period: "Mar 2013 – Jan 2017",
+      period: "Mar 2015 – Jan 2017",
       description:
-        "Delivered undergraduate statistics courses for BSc students across Psychology, Business, and Accounting, and supported undergraduate modules in Statistical Inference and Regression Analysis.",
-      topics: ["Undergraduate Statistics", "Statistical Inference", "Regression Analysis"]
+        "Delivered undergraduate statistics courses for BSc students across Psychology, Business, and Accounting."
+    },
+    {
+      role: "Teaching Assistant",
+      institution: "Federal University of Rio de Janeiro (UFRJ)",
+      location: "Rio de Janeiro, Brazil",
+      period: "Mar 2013 – Dec 2013",
+      description:
+        "Supported undergraduate teaching in Statistical Inference and Regression Analysis."
     }
   ],
 
@@ -300,7 +302,7 @@ window.SITE_CONTENT = {
           "Joining the Computational Oncology Group to develop statistical, machine learning, and computational methods for clinical decision-making in oncology."
       },
       {
-        period: "Nov 2025 – Nov 2026",
+        period: "Nov 2025 – Oct 2026",
         role: "Postdoctoral Associate",
         organization: "University of California, San Francisco (UCSF)",
         location: "San Francisco, USA",
