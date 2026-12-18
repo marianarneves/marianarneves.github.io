@@ -4,7 +4,7 @@ Source for [marianarneves.github.io](https://marianarneves.github.io/), a lightw
 
 ## Structure
 
-- `data/content.js` — **All site content** (bio, affiliations, links, publications, theses, projects, teaching, and CV). Edit this single file to update the site.
+- `data/content.js` — **All site content** (bio, affiliations, links, publications, projects, teaching, and CV). Edit this single file to update the site.
 - `index.html` — Page structure and SEO metadata.
 - `assets/css/styles.css` — Warm editorial academic design system and print-friendly CV styles.
 - `assets/js/app.js` — Client-side rendering, publication topic filtering/search, and citation copy.

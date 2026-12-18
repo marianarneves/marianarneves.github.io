@@ -176,7 +176,6 @@
     }
 
     renderPublicationsList();
-    renderTheses();
   }
 
   function renderPublicationsList() {
@@ -314,27 +313,6 @@
       showToast("Unable to copy automatically");
     }
     document.body.removeChild(area);
-  }
-
-  function renderTheses() {
-    const thesesEl = document.getElementById("theses-list");
-    if (!thesesEl) return;
-
-    thesesEl.innerHTML = data.theses
-      .map(
-        (thesis) => `
-        <li class="thesis-item">
-          <div class="pub-year-col">
-            <span class="pub-year">${escapeHtml(thesis.year)}</span>
-            <span class="pub-type">${escapeHtml(thesis.degree)}</span>
-          </div>
-          <div>
-            <h4 class="pub-title">${escapeHtml(thesis.title)}</h4>
-            <p class="pub-venue" style="margin-bottom:0">${escapeHtml(thesis.institution)}</p>
-          </div>
-        </li>`
-      )
-      .join("");
   }
 
   /* ------------------------------------------------------------------------
