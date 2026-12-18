@@ -376,7 +376,7 @@
                     }
                     ${
                       hasRelated
-                        ? `<button type="button" class="pub-action-btn" data-open-related-pubs="${index}" aria-haspopup="dialog">Related Publications (${relatedIds.length})</button>`
+                        ? `<button type="button" class="pub-action-btn" data-open-related-pubs="${index}" aria-haspopup="dialog">Related Publications</button>`
                         : ""
                     }
                     ${(proj.links || [])
