@@ -240,7 +240,7 @@ window.SITE_CONTENT = {
       tags: ["Python", "R", "Machine Learning", "Decision Trees", "Calibration"],
       links: [
         { label: "GitHub Repository", url: "https://github.com/marianarneves/DR-TB-Modelling" },
-        { label: "Related Publications", url: "#publications", topic: "Tuberculosis" }
+        { label: "Related Publications", url: "#publications" }
       ]
     },
     {
@@ -251,7 +251,7 @@ window.SITE_CONTENT = {
         "Probabilistic graphical models developed with clinicians as part of the PAMBAYESIAN research programme to model longitudinal blood glucose control, treatment decisions, and maternal outcomes in gestational diabetes care.",
       tags: ["Bayesian Networks", "Causal Inference", "Probabilistic Modelling"],
       links: [
-        { label: "Related Publications", url: "#publications", topic: "Gestational Diabetes" }
+        { label: "Related Publications", url: "#publications" }
       ]
     }
   ],

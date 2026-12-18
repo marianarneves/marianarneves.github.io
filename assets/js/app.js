@@ -128,86 +128,17 @@
   }
 
   /* ------------------------------------------------------------------------
-     3. Publications (Filter, Search, Abstract Drawer, Copy Citation)
+     3. Publications (List, Abstract Drawer, Copy Citation)
      ------------------------------------------------------------------------ */
-  let activeTopic = "All";
-  let searchQuery = "";
-
   function initPublications() {
-    const filterContainer = document.getElementById("pub-filters");
-    const searchInput = document.getElementById("pub-search");
-
-    const topicSet = new Set(["All"]);
-    data.publications.forEach((pub) => {
-      (pub.topics || []).forEach((t) => topicSet.add(t));
-    });
-
-    if (filterContainer) {
-      filterContainer.innerHTML = Array.from(topicSet)
-        .map(
-          (topic) => `
-          <button
-            type="button"
-            class="filter-btn ${topic === activeTopic ? "is-active" : ""}"
-            data-topic="${escapeHtml(topic)}"
-            aria-pressed="${topic === activeTopic ? "true" : "false"}"
-          >${escapeHtml(topic)}</button>`
-        )
-        .join("");
-
-      filterContainer.addEventListener("click", (event) => {
-        const btn = event.target.closest(".filter-btn");
-        if (!btn) return;
-        activeTopic = btn.getAttribute("data-topic") || "All";
-        filterContainer.querySelectorAll(".filter-btn").forEach((b) => {
-          const isCurrent = b === btn;
-          b.classList.toggle("is-active", isCurrent);
-          b.setAttribute("aria-pressed", isCurrent ? "true" : "false");
-        });
-        renderPublicationsList();
-      });
-    }
-
-    if (searchInput) {
-      searchInput.addEventListener("input", (event) => {
-        searchQuery = event.target.value.trim().toLowerCase();
-        renderPublicationsList();
-      });
-    }
-
     renderPublicationsList();
   }
 
   function renderPublicationsList() {
     const listEl = document.getElementById("pub-list");
-    const countEl = document.getElementById("pub-count");
     if (!listEl) return;
 
-    const filtered = data.publications.filter((pub) => {
-      const matchesTopic = activeTopic === "All" || (pub.topics || []).includes(activeTopic);
-      if (!matchesTopic) return false;
-      if (!searchQuery) return true;
-      const haystack = `${pub.title} ${pub.authors} ${pub.venue} ${pub.year} ${(pub.topics || []).join(
-        " "
-      )}`.toLowerCase();
-      return haystack.includes(searchQuery);
-    });
-
-    if (countEl) {
-      const total = data.publications.length;
-      countEl.textContent =
-        filtered.length === total
-          ? `Showing all ${total} selected publications`
-          : `Showing ${filtered.length} of ${total} publications`;
-    }
-
-    if (filtered.length === 0) {
-      listEl.innerHTML =
-        '<li class="pub-empty">No publications match the current filter or search term.</li>';
-      return;
-    }
-
-    listEl.innerHTML = filtered
+    listEl.innerHTML = data.publications
       .map((pub, index) => {
         const absId = `pub-abstract-${index}`;
         const titleHtml = pub.paperUrl
@@ -367,12 +298,9 @@
                     ${(proj.links || [])
                       .map((link) => {
                         const isInternal = (link.url || "").startsWith("#");
-                        const topicAttr = link.topic
-                          ? ` data-pub-topic="${escapeHtml(link.topic)}"`
-                          : "";
                         return `<a href="${escapeHtml(link.url)}"${
                           isInternal ? "" : ' target="_blank" rel="noopener noreferrer"'
-                        }${topicAttr} class="text-link">${escapeHtml(
+                        } class="text-link">${escapeHtml(
                           link.label
                         )} <span aria-hidden="true">${isInternal ? "&rarr;" : "&#8599;"}</span></a>`;
                       })
@@ -386,24 +314,6 @@
       .join("");
 
     grid.addEventListener("click", (event) => {
-      const topicLink = event.target.closest("[data-pub-topic]");
-      if (topicLink) {
-        const topic = topicLink.getAttribute("data-pub-topic");
-        const filterContainer = document.getElementById("pub-filters");
-        const searchInput = document.getElementById("pub-search");
-        if (searchInput) {
-          searchInput.value = "";
-          searchQuery = "";
-        }
-        if (topic && filterContainer) {
-          const targetBtn = Array.from(filterContainer.querySelectorAll(".filter-btn")).find(
-            (b) => b.getAttribute("data-topic") === topic
-          );
-          if (targetBtn) targetBtn.click();
-        }
-        return;
-      }
-
       const btn = event.target.closest("[data-toggle-proj-abstract]");
       if (!btn) return;
       const targetId = btn.getAttribute("data-toggle-proj-abstract");
